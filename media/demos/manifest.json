@@ -1,0 +1,70 @@
+{
+  "source_project": "https://multiplylabs.github.io/brace/",
+  "gif_options": [
+    "-an",
+    "-loop",
+    "0"
+  ],
+  "clips": [
+    {
+      "file": "force-compensation.gif",
+      "source": "https://multiplylabs.github.io/brace/assets/video/kettlebell_carry.mp4",
+      "source_sha256": "f74c789237e633f7c4910e33b25a3c5b2b40f333bebcab6d590aa0f4c7c9abcd",
+      "sha256": "fe17a5361889cf50be6d8567c0b033139913345d8894dfa062b98d88420d1317",
+      "width": 440,
+      "height": 248,
+      "fps": 8,
+      "frames": 80,
+      "duration_seconds": 10.01,
+      "bytes": 662913,
+      "loop": "infinite",
+      "playback": "as published",
+      "filter_complex": "[0:v]fps=8,scale=440:248:force_original_aspect_ratio=decrease:flags=lanczos,pad=440:248:(ow-iw)/2:(oh-ih)/2:color=0x111827,split[a][b];[a]palettegen=max_colors=80:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle"
+    },
+    {
+      "file": "force-exertion.gif",
+      "source": "https://multiplylabs.github.io/brace/assets/video/syringe_insertion.mp4",
+      "source_sha256": "ea669381b17d0fb7f12a40602717fa033a03a4da4c92b4f953572f83c61869e7",
+      "sha256": "6fde69b0600cb69ec04f5ddcc8b1bfd20f667da0cd6775cf862f1e2d4525398f",
+      "width": 440,
+      "height": 248,
+      "fps": 8,
+      "frames": 72,
+      "duration_seconds": 9.01,
+      "bytes": 2507917,
+      "loop": "infinite",
+      "playback": "2x, as published",
+      "filter_complex": "[0:v]fps=8,scale=440:248:force_original_aspect_ratio=decrease:flags=lanczos,pad=440:248:(ow-iw)/2:(oh-ih)/2:color=0x111827,split[a][b];[a]palettegen=max_colors=80:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle"
+    },
+    {
+      "file": "terrain-adaptation.gif",
+      "source": "https://multiplylabs.github.io/brace/assets/video/cart_push_slope.mp4",
+      "source_sha256": "10d2f4653856f1efc02d3144a3acbfa1c3388fad66401d67a51f62b74bd3aafb",
+      "sha256": "5fc1814a883bf99b4159ac29bed10861874d6c6218c4aff934c050ad9136ef5d",
+      "width": 440,
+      "height": 248,
+      "fps": 8,
+      "frames": 44,
+      "duration_seconds": 5.51,
+      "bytes": 2302885,
+      "loop": "infinite",
+      "playback": "as published",
+      "filter_complex": "[0:v]fps=8,scale=440:248:force_original_aspect_ratio=decrease:flags=lanczos,pad=440:248:(ow-iw)/2:(oh-ih)/2:color=0x111827,split[a][b];[a]palettegen=max_colors=80:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle"
+    },
+    {
+      "file": "teleoperation.gif",
+      "source": "https://multiplylabs.github.io/brace/assets/video/teleop_remote.mp4",
+      "source_sha256": "c7dd6d40b5b8f90b320eac189e2b90d40cf2da122747827fb15884e283544221",
+      "sha256": "4d71b2d5487948c88dbc137bc158276c011d7b1560b4542310ea66acd2bbffb2",
+      "width": 440,
+      "height": 248,
+      "fps": 8,
+      "frames": 80,
+      "duration_seconds": 10.01,
+      "bytes": 1999117,
+      "loop": "infinite",
+      "playback": "2x, as published",
+      "filter_complex": "[0:v]fps=8,scale=440:248:force_original_aspect_ratio=decrease:flags=lanczos,pad=440:248:(ow-iw)/2:(oh-ih)/2:color=0x111827,split[a][b];[a]palettegen=max_colors=80:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle"
+    }
+  ]
+}

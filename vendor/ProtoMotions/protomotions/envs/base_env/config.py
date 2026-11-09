@@ -1,0 +1,148 @@
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 The ProtoMotions Developers
+# SPDX-License-Identifier: Apache-2.0
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+# http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+#
+"""Configuration classes for the base environment.
+
+This module defines the configuration dataclasses for environment settings,
+rewards, terminations, and observation components.
+"""
+
+from typing import Optional, Dict, Any, TYPE_CHECKING
+from dataclasses import dataclass, field
+
+from protomotions.envs.obs.scene_obs import SceneObsConfig
+from protomotions.envs.motion_manager.config import MotionManagerConfig
+from protomotions.envs.control.base import ControlComponentConfig
+
+if TYPE_CHECKING:
+    from protomotions.components.terrains.curriculum import TerrainCurriculumConfig
+    from protomotions.envs.mdp_component import MdpComponent
+
+
+@dataclass
+class EnvConfig:
+    """Main environment configuration."""
+
+    max_episode_length: int = field(
+        default=300,
+        metadata={"help": "Maximum steps per episode before automatic reset.", "min": 1}
+    )
+    reset_grace_period: int = field(
+        default=5,
+        metadata={"help": "Steps after reset where grace period applies (for zeroing unreliable rewards).", "min": 0}
+    )
+    num_state_history_steps: int = field(
+        default=0,
+        metadata={"help": "Number of historical state steps to store. 0 = no history.", "min": 0}
+    )
+    privileged_dr_obs: bool = field(
+        default=False,
+        metadata={
+            "help": "Expose per-env privileged domain-randomization factors (friction, "
+            "push) as observations ('priv_friction', 'priv_push') for RMA-style "
+            "extrinsics encoding. Terrain heightmap is already exposed as 'terrain'."
+        },
+    )
+
+    terrain_curriculum: Optional["TerrainCurriculumConfig"] = field(
+        default=None,
+        metadata={
+            "help": "Per-env terrain difficulty curriculum (IsaacLab terrain_levels_vel "
+            "style): start easy, promote/demote per env at reset by distance + AMP "
+            "style. None disables it. Only applies to terrain (non-scene) spawns."
+        },
+    )
+
+    _target_: str = "protomotions.envs.base_env.env.BaseEnv"
+
+    scene_obs: SceneObsConfig = field(
+        default_factory=SceneObsConfig,
+        metadata={"help": "Scene observation configuration."}
+    )
+
+    motion_manager: MotionManagerConfig = field(
+        default_factory=MotionManagerConfig,
+        metadata={"help": "Motion manager for reference motion handling."}
+    )
+
+    ref_respawn_offset: float = field(
+        default=0.05,
+        metadata={"help": "Height offset for respawning relative to reference.", "min": 0.0}
+    )
+    ref_object_respawn_offset: float = field(
+        default=0.0,
+        metadata={"help": "Height offset for object respawning."}
+    )
+    disable_reference_state_init: bool = field(
+        default=False,
+        metadata={"help": (
+            "Force every reset to the default/init-pose state instead of reference-state-init "
+            "(RSI). RSI spawns each env at a random reference-motion frame and derives the "
+            "respawn offset from it; for fixed-scene tasks (e.g. cart-pushing) that randomizes "
+            "the robot's placement relative to the scene object and can spawn it interpenetrating "
+            "-> physics NaN. The AMP discriminator still samples its motion reference separately, "
+            "so style learning is unaffected."
+        )}
+    )
+    ref_contact_smooth_window: int = field(
+        default=0,
+        metadata={"help": "Window length for smoothing contact labels. 0 = no smoothing.", "min": 0}
+    )
+    skip_correct_terrain_height_on_flat: bool = field(
+        default=True,
+        metadata={"help": "Skip terrain height correction when terrain is flat (optimization)."}
+    )
+
+    show_terrain_markers: bool = field(
+        default=False,
+        metadata={"help": "Show terrain markers during evaluation. Uses significant memory in IsaacGym."}
+    )
+    save_dir: str = field(
+        default="",
+        metadata={"help": "Directory for saving evaluation outputs."}
+    )
+
+    reward_components: Dict[str, "MdpComponent"] = field(
+        default_factory=dict,
+        metadata={"help": "Dictionary of named reward components. Each is a MdpComponent."}
+    )
+    
+    control_components: Dict[str, ControlComponentConfig] = field(
+        default_factory=dict,
+        metadata={"help": "Dictionary of stateful task/control managers."}
+    )
+    
+    termination_components: Dict[str, "MdpComponent"] = field(
+        default_factory=dict,
+        metadata={"help": "Dictionary of termination functions. Each is a MdpComponent."}
+    )
+    
+    observation_components: Dict[str, "MdpComponent"] = field(
+        default_factory=dict,
+        metadata={"help": "Dictionary of observation functions. Each is a MdpComponent."}
+    )
+
+    action_config: Optional[Dict[str, Any]] = field(
+        default=None,
+        metadata={"help": "Single action processing config dict with 'fn' key. Use make_pd_action_config() helper."}
+    )
+
+    num_raw_actions: Optional[int] = field(
+        default=None,
+        metadata={"help": "Policy/raw action dim when it differs from the robot's dof count "
+                          "(e.g. an action_config that expands a smaller policy output onto all dofs, "
+                          "like a binary grasp signal driving finger PD targets). Defaults to "
+                          "robot_config.number_of_actions (one output per dof)."}
+    )

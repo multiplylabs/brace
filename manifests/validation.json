@@ -1,0 +1,242 @@
+{
+  "public_release_checks": "public-release.json",
+  "tests": {
+    "passed": 50
+  },
+  "full_retraining_completed": false,
+  "paper_performance_reproduced": false,
+  "public_runtime_artifacts_hosted": true,
+  "full_training_data_redistribution_verified": false,
+  "historical_training_clip_checks": {
+    "training_smokes": {
+      "exert": {
+        "epoch": 1,
+        "step_count": 64,
+        "finite_model_tensors": true,
+        "optimizer_state_saved": true
+      },
+      "comp": {
+        "epoch": 1,
+        "step_count": 64,
+        "finite_model_tensors": true,
+        "optimizer_state_saved": true
+      },
+      "student": {
+        "epoch": 1,
+        "step_count": 64,
+        "finite_model_tensors": true,
+        "optimizer_state_saved": true
+      }
+    },
+    "rollouts": {
+      "isaac": {
+        "kind": "functional_smoke",
+        "steps": 50,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 8.94178246498108,
+          "hand_force/force_cmd_norm": 0.0,
+          "hand_force/force_meas_norm": 0.0,
+          "hand_force/torque_cmd_norm": 0.0,
+          "hand_force/torque_meas_norm": 0.0,
+          "hand_disturbance/force_ext_w_norm": 0.0,
+          "hand_disturbance/torque_ext_w_norm": 0.0
+        }
+      },
+      "mujoco-zero": {
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 10.006642060279846
+        }
+      },
+      "mujoco-exert": {
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 9.346659436225892,
+          "hand_force/force_cmd_norm": 3.0,
+          "hand_force/force_meas_norm": 4.176176465153694,
+          "hand_force/torque_cmd_norm": 0.10000000149011612,
+          "hand_force/torque_meas_norm": 0.5492849436402321,
+          "hand_disturbance/force_ext_w_norm": 0.0,
+          "hand_disturbance/torque_ext_w_norm": 0.0
+        }
+      },
+      "mujoco-comp": {
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 9.717966303825378,
+          "hand_force/force_cmd_norm": 0.0,
+          "hand_force/force_meas_norm": 0.0,
+          "hand_force/torque_cmd_norm": 0.0,
+          "hand_force/torque_meas_norm": 0.0,
+          "hand_disturbance/force_ext_w_norm": 6.0,
+          "hand_disturbance/torque_ext_w_norm": 0.0
+        }
+      },
+      "mujoco-onnx": {
+        "kind": "functional_smoke",
+        "steps": 50,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 9.60372519493103,
+          "hand_force/force_cmd_norm": 0.0,
+          "hand_force/force_meas_norm": 0.0,
+          "hand_force/torque_cmd_norm": 0.0,
+          "hand_force/torque_meas_norm": 0.0,
+          "hand_disturbance/force_ext_w_norm": 0.0,
+          "hand_disturbance/torque_ext_w_norm": 0.0
+        },
+        "policy_runtime": "onnxruntime",
+        "live_action_max_abs_difference": 9.213387966156006e-05
+      }
+    },
+    "evaluation_smoke": {
+      "clips": 4,
+      "max_eval_steps": 100,
+      "training_subset": true,
+      "metrics": {
+        "eval/action_delta_max_deg": 14.910145,
+        "eval/action_delta_max_rad": 0.260231,
+        "eval/action_delta_mean_deg": 3.471387,
+        "eval/action_delta_mean_rad": 0.060587,
+        "eval/action_rate_mean_rad_s": 3.029354,
+        "eval/gr_error/max": 2.634146,
+        "eval/gr_error/mean": 0.778583,
+        "eval/gr_error/min": 0.134756,
+        "eval/gt_error/max": 1.42204,
+        "eval/gt_error/mean": 0.268065,
+        "eval/gt_error/min": 0.066722,
+        "eval/high_jerk_frame_percentage_mean": 78.08642,
+        "eval/local_body_error/max": 1.26657,
+        "eval/local_body_error/mean": 0.342359,
+        "eval/local_body_error/min": 0.093426,
+        "eval/max_joint_error/max": 1.597873,
+        "eval/max_joint_error/mean": 0.448007,
+        "eval/max_joint_error/min": 0.128646,
+        "eval/normalized_jerk_mean": 7467.03125,
+        "eval/sonic_anchor_height/failure_rate": 0.25,
+        "eval/sonic_anchor_height/max": 0.795392,
+        "eval/sonic_anchor_height/mean": 0.075081,
+        "eval/sonic_anchor_height/min": 0.000312,
+        "eval/sonic_anchor_ori/failure_rate": 0.5,
+        "eval/sonic_anchor_ori/max": 3.13378,
+        "eval/sonic_anchor_ori/mean": 0.56767,
+        "eval/sonic_anchor_ori/min": 0.036488,
+        "eval/sonic_ee_height/failure_rate": 0.25,
+        "eval/sonic_ee_height/max": 0.811908,
+        "eval/sonic_ee_height/mean": 0.158063,
+        "eval/sonic_ee_height/min": 0.011349,
+        "eval/success_rate": 0.5,
+        "force_eval/brace_err_global_mm": 1001.189898,
+        "force_eval/brace_err_hands_local_mm": 173.999817,
+        "force_eval/brace_err_local_mm": 71.475324,
+        "force_eval/brace_offset_from_clip_mm": 36.707405,
+        "force_eval/force_active_hand_steps": 504.0,
+        "force_eval/force_cmd_dial_N": 3.0,
+        "force_eval/force_cmd_effective_N": 2.505629,
+        "force_eval/force_cmd_feasible_frac": 0.83521,
+        "force_eval/force_dial_cmd_N": 3.0,
+        "force_eval/force_dial_err_abs_N": 7.908732,
+        "force_eval/force_dial_err_signed_N": -5.610556,
+        "force_eval/force_dial_within_20pct": 9.920635,
+        "force_eval/force_err_abs_N": 7.492671,
+        "force_eval/force_err_pct_of_cmd": 299.033505,
+        "force_eval/force_err_rel": 3.894392,
+        "force_eval/force_err_rel_rms": 6.278816,
+        "force_eval/force_err_rms_N": 10.702377,
+        "force_eval/force_err_signed_N": -5.116185,
+        "force_eval/force_meas_mag_N": 7.906359,
+        "force_eval/force_produced_along_n_N": -2.610556,
+        "force_eval/force_within_20pct": 10.119048,
+        "force_eval/settled_brace_err_hands_local_mm": 170.349666,
+        "force_eval/settled_brace_err_local_mm": 71.32299,
+        "force_eval/settled_force_cmd_N": 2.44474,
+        "force_eval/settled_force_dial_cmd_N": 3.0,
+        "force_eval/settled_force_dial_err_abs_N": 7.902233,
+        "force_eval/settled_force_dial_err_signed_N": -5.733802,
+        "force_eval/settled_force_dial_within_20pct": 13.068182,
+        "force_eval/settled_force_err_abs_N": 7.445066,
+        "force_eval/settled_force_err_pct_of_cmd": 304.534109,
+        "force_eval/settled_force_err_rel": 4.117839,
+        "force_eval/settled_force_err_rel_rms": 6.689793,
+        "force_eval/settled_force_err_rms_N": 10.659597,
+        "force_eval/settled_force_err_signed_N": -5.178541,
+        "force_eval/settled_force_meas_along_n_N": -2.733802,
+        "force_eval/settled_force_produced_along_n_N": -2.733802,
+        "force_eval/settled_force_within_10pct": 5.113636,
+        "force_eval/settled_force_within_20pct": 13.068182,
+        "force_eval/settled_force_within_50pct": 28.125
+      }
+    },
+    "compensation_evaluation_smoke": {
+      "clips": 4,
+      "max_eval_steps": 100,
+      "per_hand_force_N": 6,
+      "success_rate": 1.0,
+      "training_subset": true
+    },
+    "release_entrypoint_training_smokes": {
+      "stages": {
+        "exert": {
+          "epoch": 1,
+          "step_count": 64,
+          "finite_model_tensors": true,
+          "optimizer_state_saved": true
+        },
+        "comp": {
+          "epoch": 1,
+          "step_count": 64,
+          "finite_model_tensors": true,
+          "optimizer_state_saved": true
+        },
+        "student": {
+          "epoch": 1,
+          "step_count": 64,
+          "finite_model_tensors": true,
+          "optimizer_state_saved": true
+        }
+      },
+      "student_used_new_teacher_checkpoints": true,
+      "kind": "one_update_functional_check"
+    },
+    "student_frozen_config_resume": {
+      "passed": true,
+      "simulator": "isaaclab",
+      "used_saved_teacher_paths": true,
+      "pretrained_bundle_checks_bypassed": true
+    }
+  },
+  "historical_checks_note": "Earlier runtime checks used locally available training clips, which are not distributed. Public CI uses only the procedural standing fixture.",
+  "public_models": {
+    "configuration": "../configs/huggingface.json",
+    "public": true,
+    "gated": false,
+    "checkpoint_weights_changed": false
+  }
+}

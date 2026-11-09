@@ -1,0 +1,247 @@
+diff --git a/protomotions/agents/evaluators/config.py b/protomotions/agents/evaluators/config.py
+index 08f32e0..82bbe45 100644
+--- a/protomotions/agents/evaluators/config.py
++++ b/protomotions/agents/evaluators/config.py
+@@ -74,6 +74,17 @@ class MimicEvaluatorConfig(EvaluatorConfig):
+     """Configuration for Mimic evaluator."""
+ 
+     _target_: str = "protomotions.agents.evaluators.mimic_evaluator.MimicEvaluator"
++    spawn_flat: bool = field(
++        default=True,
++        metadata={
++            "help": (
++                "Spawn every evaluation episode on FLAT ground. True keeps a score "
++                "comparable across terrain configs -- a run whose terrain carries slopes "
++                "still evaluates on its flat cells. Set False to evaluate ON the terrain, "
++                "which is a different measurement and not comparable to a flat one."
++            )
++        },
++    )
+     save_predicted_motion_lib_every: Optional[int] = field(
+         default=3,
+         metadata={"help": "Save pred_motion_lib every M evals. None = disabled.", "min": 1}
+diff --git a/protomotions/agents/evaluators/mimic_evaluator.py b/protomotions/agents/evaluators/mimic_evaluator.py
+index 6350d1f..3fc66b8 100644
+--- a/protomotions/agents/evaluators/mimic_evaluator.py
++++ b/protomotions/agents/evaluators/mimic_evaluator.py
+@@ -256,8 +256,15 @@ class MimicEvaluator(BaseEvaluator):
+         self.motion_manager.motion_times[env_ids] = 0.0
+     
+     def _get_reset_kwargs(self) -> dict:
+-        """Customize env.reset() for mimic evaluation."""
+-        return {"sample_flat": True, "disable_motion_resample": True}
++        """Customize env.reset() for mimic evaluation.
++
++        ``spawn_flat`` is read with ``getattr`` so configs pickled before the field existed
++        keep the flat-spawn behaviour they were scored with.
++        """
++        return {
++            "sample_flat": bool(getattr(self.config, "spawn_flat", True)),
++            "disable_motion_resample": True,
++        }
+     
+     def _check_eval_components(self, env_ids: Tensor, step_idx: int) -> None:
+         """Filter by frame limits and check failures only for active clips."""
+diff --git a/protomotions/inference_agent.py b/protomotions/inference_agent.py
+index ae608d3..9a1d4ae 100644
+--- a/protomotions/inference_agent.py
++++ b/protomotions/inference_agent.py
+@@ -115,6 +115,15 @@ def create_parser():
+         default=[],
+         help="Config overrides in format key=value (e.g., env.max_episode_length=5000 simulator.headless=True)",
+     )
++    # TEMP/diagnostic: loop the mimic reference over only frames [0, END] (inclusive) instead
++    # of the whole clip, without triggering a clip-end reset. Use to test whether a tracker can
++    # hold a short standing segment (e.g. --motion-frame-end 10).
++    parser.add_argument(
++        "--motion-frame-end",
++        type=int,
++        default=None,
++        help="TEMP: loop the mimic reference over frames [0, END] (no reset). e.g. 10 for a standing hold.",
++    )
+ 
+     return parser
+ 
+@@ -312,6 +321,22 @@ def main():
+         terrain_config, simulator_config
+     )
+ 
++    # Non-IsaacLab sims (MuJoCo) render ONLY a flat ground plane -- they never build
++    # the terrain heightfield mesh. The env reset still offsets the spawn height by
++    # the terrain height at the sampled cell, and any non-flat terrain (rough slopes/
++    # stairs) carries negative heights that get normalized UP (Terrain.__init__), so
++    # even the "flat" row-0 cells sit above z=0. On MuJoCo's flat floor the robot then
++    # spawns in the air and drops on its face. Force the terrain fully flat so every
++    # cell is at z=0 and there is no spawn-height offset anywhere.
++    if args.simulator != "isaaclab" and terrain_config is not None:
++        if hasattr(terrain_config, "terrain_proportions"):
++            # [smooth slope, rough slope, stairs up, stairs down, discrete, stepping,
++            # poles, flat] -> 100% flat.
++            terrain_config.terrain_proportions = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
++        if hasattr(terrain_config, "num_levels"):
++            terrain_config.num_levels = 1
++        log.info("Non-IsaacLab sim: forcing FLAT terrain (no slopes) for %s", args.simulator)
++
+     # Create components
+     from protomotions.utils.component_builder import build_all_components
+ 
+@@ -350,6 +375,45 @@ def main():
+         simulator=simulator,
+     )
+ 
++    # TEMP/diagnostic: loop the mimic reference over frames [0, END] with no clip-end reset.
++    # Wrapping motion_times below the full clip length means get_done_tracks() never fires, so
++    # the robot is NOT respawned each loop (a reset would teleport it and mask any fall) -- it
++    # must genuinely balance on the looping standing segment.
++    if args.motion_frame_end is not None:
++        import types
++
++        import torch as _torch
++
++        _end = int(args.motion_frame_end)
++        _mdt = float(motion_lib.motion_dt.reshape(-1)[0])
++        _win = (_end + 1) * _mdt  # loop window [0, END] inclusive, in seconds
++
++        def _looped_post_physics_step(self, _w=_win):
++            self.motion_times = _torch.remainder(self.motion_times + self.env_dt, _w)
++
++        env.motion_manager.post_physics_step = types.MethodType(
++            _looped_post_physics_step, env.motion_manager
++        )
++        log.info(f"[TEMP] Looping mimic reference over frames [0, {_end}] ({_win:.3f}s), no reset")
++
++    # Terrain viz: the curriculum starts every env on a difficulty row and is frozen
++    # at inference (no resets promote it). Steepness scales with the row
++    # (slope ~= row/num_levels * 0.4).
++    #
++    # IMPORTANT: env reset offsets the spawn height by the terrain height at the
++    # sampled cell (find_terrain_height_for_max_below_body). ONLY IsaacLab builds the
++    # terrain heightfield mesh in the physics scene; the MuJoCo simulator uses a FLAT
++    # ground plane and ignores the terrain. So on a non-flat row the robot would spawn
++    # at (default_height + slope_height) above MuJoCo's flat floor -- i.e. way up in
++    # the air, then drop. Pin FLAT (row 0) for MuJoCo (and any non-IsaacLab sim); use
++    # a steep row (~13.7 deg at num_levels=5) only on IsaacLab where terrain exists.
++    if getattr(env, "terrain_curriculum", None) is not None:
++        if args.simulator == "isaaclab":
++            viz_level = min(3, env.terrain.env_rows - 1)
++        else:
++            viz_level = 0
++        env.terrain_curriculum.terrain_levels.fill_(viz_level)
++
+     # Determine root_dir for agent based on checkpoint path
+     agent_kwargs = {}
+     checkpoint_path = Path(args.checkpoint)
+diff --git a/protomotions/simulator/mujoco/simulator.py b/protomotions/simulator/mujoco/simulator.py
+index a429c47..5940eac 100644
+--- a/protomotions/simulator/mujoco/simulator.py
++++ b/protomotions/simulator/mujoco/simulator.py
+@@ -1073,11 +1073,68 @@ class MujocoSimulator(Simulator):
+         # Camera already set up in _init_viewer
+         pass
+ 
++    # Arrow markers use a canonical +X axis in the shared abstraction (IsaacLab's
++    # arrow_x.usd; steering builds its orientation the same way), but MuJoCo's
++    # mjGEOM_ARROW points along local +Z. This fixed matrix maps +Z -> +X so the
++    # rendered arrow lands along the abstraction's direction after the marker rotation.
++    _ARROW_Z_TO_X = np.array(
++        [[0.0, 0.0, 1.0], [0.0, 1.0, 0.0], [-1.0, 0.0, 0.0]], dtype=np.float64
++    )
++
+     def _update_simulator_markers(
+         self, markers_state: Optional[Dict[str, MarkerState]] = None
+     ) -> None:
+-        """Update visualization markers (no-op for now)."""
+-        pass
++        """Draw visualization markers into the passive viewer's user scene.
++
++        Supports the shared marker abstraction (sphere + arrow). Orientation arrives as
++        wxyz here (the base converts from xyzw for MuJoCo's w-first convention). Geoms are
++        rebuilt from scratch each call and shown on the next viewer.sync().
++        """
++        if self.headless or self.viewer is None or not self._viewer_initialized:
++            return
++
++        scn = self.viewer.user_scn
++        scn.ngeom = 0
++        if not markers_state:
++            return
++
++        for name, ms in markers_state.items():
++            if ms.translation is None:
++                continue
++            cfg = self._original_marker_configs.get(name)
++            marker_type = getattr(cfg, "type", "sphere")
++            color = ms.color if ms.color is not None else getattr(cfg, "color", (1.0, 0.0, 0.0))
++            rgba = np.array([color[0], color[1], color[2], 1.0], dtype=np.float32)
++
++            trans = ms.translation.reshape(-1, 3).detach().cpu().numpy().astype(np.float64)
++            orient = None
++            if ms.orientation is not None:
++                orient = ms.orientation.reshape(-1, 4).detach().cpu().numpy().astype(np.float64)
++
++            for i in range(trans.shape[0]):
++                if scn.ngeom >= scn.maxgeom:
++                    break
++                pos = trans[i]
++                # Skip markers thrown out of view (hidden) or with invalid positions.
++                if not np.all(np.isfinite(pos)) or pos[2] < -1.0e5:
++                    continue
++
++                geom = scn.geoms[scn.ngeom]
++                if marker_type == "arrow":
++                    mat = np.zeros(9, dtype=np.float64)
++                    quat = orient[i] if orient is not None else np.array([1.0, 0.0, 0.0, 0.0])
++                    mujoco.mju_quat2Mat(mat, quat)
++                    rot = mat.reshape(3, 3) @ self._ARROW_Z_TO_X
++                    size = np.array([0.012, 0.012, 0.25], dtype=np.float64)  # radius, radius, length
++                    mujoco.mjv_initGeom(
++                        geom, mujoco.mjtGeom.mjGEOM_ARROW, size, pos, rot.reshape(-1), rgba
++                    )
++                else:
++                    size = np.array([0.03, 0.03, 0.03], dtype=np.float64)
++                    mujoco.mjv_initGeom(
++                        geom, mujoco.mjtGeom.mjGEOM_SPHERE, size, pos, np.eye(3).reshape(-1), rgba
++                    )
++                scn.ngeom += 1
+ 
+     def render(self) -> None:
+         """Render current simulation state."""
+diff --git a/protomotions/utils/config_utils.py b/protomotions/utils/config_utils.py
+index 9371ecd..a9ff354 100644
+--- a/protomotions/utils/config_utils.py
++++ b/protomotions/utils/config_utils.py
+@@ -193,7 +193,7 @@ def apply_config_overrides(
+                 target = getattr(target, field)
+ 
+         final_field = field_path[-1]
+-        allowed_field_types = [int, float, bool, str, type(None)]
++        allowed_field_types = [int, float, bool, str, type(None), list, tuple]
+ 
+         if isinstance(target, dict):
+             if final_field not in target:
+diff --git a/protomotions/utils/legacy_pickle_compat.py b/protomotions/utils/legacy_pickle_compat.py
+index e52ff00..fab829e 100644
+--- a/protomotions/utils/legacy_pickle_compat.py
++++ b/protomotions/utils/legacy_pickle_compat.py
+@@ -176,6 +176,21 @@ def register_legacy_module_aliases() -> None:
+             sys.modules[pkg_name] = pkg
+ 
+     for old_path, new_path in _MODULE_ALIASES.items():
++        # Prefer the REAL module when it is importable (e.g. the seahorse
++        # ``tasks.*`` package on PYTHONPATH). That package ships the current,
++        # correctly-named symbols -- including the ``compute_masked_*`` wrappers
++        # that route body masking through ``body_transform`` -- and is exactly
++        # the code that trained the checkpoint. Overriding it with the renamed
++        # in-tree ``protomotions`` base would drop that behavior and can feed
++        # unsupported kwargs (e.g. ``body_include_mask``) to the base, raising a
++        # TypeError at obs time. Only fall back to the alias when no real module
++        # exists (the true pre-refactor case where ``tasks`` was removed).
++        try:
++            importlib.import_module(old_path)
++            continue
++        except ImportError:
++            pass
++
+         try:
+             target = importlib.import_module(new_path)
+         except ImportError as exc:

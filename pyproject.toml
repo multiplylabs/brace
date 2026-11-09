@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brace-repro"
+version = "0.1.0"
+description = "Reproducible BRACE training, evaluation, and robot deployment"
+requires-python = ">=3.11,<3.12"
+license = {text = "Apache-2.0"}
+dependencies = []
+
+[project.optional-dependencies]
+sim = ["torch==2.7.0", "numpy==1.26.0", "mujoco==3.9.0", "dm-control==1.0.41", "tensordict==0.9.0", "lightning==2.6.5", "hydra-core==1.3.2", "scipy==1.15.3", "trimesh==4.5.1", "scikit-image", "rtree==1.2.0", "matplotlib", "rich", "termcolor", "easydict", "wandb==0.15.12", "tensorboardX", "PyYAML", "setuptools==69.5.1"]
+export = ["onnx==1.21.0", "onnxruntime==1.23.2", "onnxscript"]
+deploy = ["pyzmq==27.1.0", "python-box==7.4.1", "pydantic==2.13.4", "colorlog==6.10.1", "pygame==2.6.1", "pynput==1.8.2", "msgpack-numpy==0.4.8", "mujoco-python-viewer==0.1.4"]
+hub = ["huggingface_hub==1.16.1", "safetensors==0.8.0"]
+dev = ["pytest>=8,<10", "build"]
+
+[project.scripts]
+brace = "brace_repro.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["brace_repro*", "brace_deploy*"]

@@ -1,0 +1,10 @@
+.git
+.venv
+artifacts
+data
+runs
+release
+__pycache__
+*.egg-info
+.pytest_cache
+.env*

@@ -1,0 +1,101 @@
+{
+  "name": "brace",
+  "framework_commit": "93f47b61fb3084bf14c3bed9b3d35fb7dd44ac16",
+  "training_motion": "data/motions/g1_bones_locomotion_lower_body_upper_locomanip.pt",
+  "smoke_motion": "data/motions/smoke.pt",
+  "asset_root": "assets/robots/g1",
+  "stages": {
+    "exert": {
+      "experiment": "experiments/release/teacher_exert_richobs.py",
+      "artifact_dir": "artifacts/teachers/exert",
+      "num_envs": 2048,
+      "batch_size": 8192,
+      "environment": {},
+      "observation_contract": {
+        "profile": "rich_obs",
+        "actor_keys": [
+          "noisy_reduced_coords_obs",
+          "noisy_mimic_reduced_coords_target_poses",
+          "historical_previous_processed_actions",
+          "noisy_historical_reduced_coords_obs",
+          "local_keypoint_target_poses"
+        ],
+        "extrinsics_keys": [
+          "terrain",
+          "priv_root_height",
+          "priv_slope_normal"
+        ],
+        "history_steps": 8,
+        "future_steps": [
+          1,
+          2,
+          3,
+          4,
+          8,
+          12,
+          16,
+          20
+        ],
+        "normalized_trunk_dim": 1428
+      }
+    },
+    "comp": {
+      "experiment": "experiments/release/teacher_comp_richobs.py",
+      "artifact_dir": "artifacts/teachers/comp",
+      "num_envs": 2048,
+      "batch_size": 8192,
+      "environment": {
+        "FORCE_COMP_MAX_FORCE": "25.0",
+        "WRENCH_COMP_MAX_TORQUE": "4.0",
+        "WRENCHCOMP_LATENT_DIM": "24",
+        "WRENCHCOMP_ENCODER_UNITS": "384,192"
+      },
+      "observation_contract": {
+        "profile": "rich_obs",
+        "actor_keys": [
+          "noisy_reduced_coords_obs",
+          "noisy_mimic_reduced_coords_target_poses",
+          "historical_previous_processed_actions",
+          "noisy_historical_reduced_coords_obs"
+        ],
+        "extrinsics_keys": [
+          "terrain",
+          "priv_root_height",
+          "hand_force_ext",
+          "hand_torque_ext"
+        ],
+        "history_steps": 8,
+        "future_steps": [
+          1,
+          2,
+          3,
+          4,
+          8,
+          12,
+          16,
+          20
+        ],
+        "normalized_trunk_dim": 1320
+      }
+    },
+    "student": {
+      "experiment": "experiments/release/student_dual_flow.py",
+      "artifact_dir": "artifacts/student",
+      "num_envs": 2048,
+      "batch_size": 8192,
+      "environment": {
+        "FORCE_COMP_MAX_FORCE": "25.0",
+        "WRENCH_COMP_MAX_TORQUE": "4.0",
+        "COMP_TEACHER_LATENT_DIM": "24",
+        "COMP_TEACHER_ENCODER_UNITS": "384,192",
+        "DUAL_EXERT_PROB": "0.5",
+        "DUAL_TOGGLE_PROB": "0.25",
+        "DUAL_W_FORCE": "0.5",
+        "DUAL_W_AUX": "0.35",
+        "DUAL_LATENT_DIM": "128",
+        "DUAL_HISTORY_LEN": "25",
+        "DUAL_BC_ARM_EMPHASIS": "0"
+      }
+    }
+  }
+}

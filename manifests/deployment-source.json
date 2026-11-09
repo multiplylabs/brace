@@ -1,0 +1,743 @@
+{
+  "sources": [
+    {
+      "source": "RoboJuDo/LICENSE",
+      "destination": "vendor/RoboJuDo/LICENSE",
+      "sha256": "392572f78edb31ba2582af6bd8fc9978f1bac6b611e6a08da93e378523831b8f"
+    },
+    {
+      "source": "RoboJuDo/pyproject.toml",
+      "destination": "vendor/RoboJuDo/pyproject.toml",
+      "sha256": "20d0aa235409ebf917f815a61a84a99d8ecfb35260a196579c3dcff28e750bae"
+    },
+    {
+      "source": "RoboJuDo/requirements.txt",
+      "destination": "vendor/RoboJuDo/requirements.txt",
+      "sha256": "3047fad14e194e426ac944c70664c7e26306f2efd947f8909c107a02a74a588c"
+    },
+    {
+      "source": "RoboJuDo/robojudo/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/__init__.py",
+      "sha256": "40985ed5e94d7063c87945e3c32193b40e4262060a4250004efac2c0a453bd6e"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/__init__.py",
+      "sha256": "9d90432dc7b27ad69b506a27ac0bec1646157a179fddf0490e28b202f94197c5"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/config_class.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/config_class.py",
+      "sha256": "1114f386102899fd8785ebf0b2e97300420be164973c773e07f1432689a01f4e"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/config_factory.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/config_factory.py",
+      "sha256": "56706a6705c93c89c85329e7d3ca8aab51b23fbeebd6784fa2cebeb2bd81eca7"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/config_manager.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/config_manager.py",
+      "sha256": "11b45754098e162049d12b3a93ac98e88c12e57a0b1dc16fe45a5bd7fca56c9a"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/__init__.py",
+      "sha256": "544767f5b1a31da975e6726d91c1a5ecc8b22df3129a3a671ed3b51a51afa390"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/asap.yaml",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/asap.yaml",
+      "sha256": "2b416ddee2ae0832bcdd62d36ed4332322a5cbb4514e07609a118e3b267c60f3"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/ctrl/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/ctrl/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/ctrl/g1_beyondmimic_ctrl_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/ctrl/g1_beyondmimic_ctrl_cfg.py",
+      "sha256": "bf6bfadc028ec4d1caba22a03fd56be7c35aa3d5b4da900d286372e15d7f3898"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/ctrl/g1_motion_ctrl_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/ctrl/g1_motion_ctrl_cfg.py",
+      "sha256": "9bcfa1ab0bf68e968db840286579670ffa3f02d8e1c6aadb165f2c0f1e8cdc44"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/ctrl/g1_twist_redis_ctrl_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/ctrl/g1_twist_redis_ctrl_cfg.py",
+      "sha256": "dd507f32832ee4b38175a21c9f5312333503a2db3a7b4d39e4d8b871e732086b"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/env/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/env/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/env/g1_dummy_env_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/env/g1_dummy_env_cfg.py",
+      "sha256": "81211880e022fc7323decc4d59ec122a45dda3dece18767e939837ef414c82bd"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/env/g1_env_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/env/g1_env_cfg.py",
+      "sha256": "a8546af716ab1592a3bed8feed6afed4c5e18d61c6f9ec65b008768390b346a9"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/env/g1_mujuco_env_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/env/g1_mujuco_env_cfg.py",
+      "sha256": "fde25c74ab5b07db88d127014507bc0cefe687f12b6fabc6fb29fcefe0d40187"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/env/g1_real_env_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/env/g1_real_env_cfg.py",
+      "sha256": "cf00b93fee52e8643e3847ec83e5d622d22eb629b11b3a2375255e1ec24ad7db"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/g1_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/g1_cfg.py",
+      "sha256": "8d139c836e90421d2cb983b358084ea593076eb20bef954766322678f846f603"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/g1_custom_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/g1_custom_cfg.py",
+      "sha256": "161c7c6b23adf578609eef7fd0beb4ef977402b695e9558ca56fbb76dfd94178"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/g1_loco_mimic_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/g1_loco_mimic_cfg.py",
+      "sha256": "36ec23b0ab88e28abd0ee8dca04ce5d0aeadf91b3be466e99748da0dde5b782c"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/pipeline/g1_locomimic_pipeline_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/pipeline/g1_locomimic_pipeline_cfg.py",
+      "sha256": "62a10b4d55700a031eb4f1cc0f23e05a24aadf84358337f2d8bb5f1b9209679d"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/policy/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/policy/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/policy/g1_amo_policy_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/policy/g1_amo_policy_cfg.py",
+      "sha256": "8ab3e7ecf28d32436f166fc3042e46daeb44dba0ed4fcb1db6be79f118b7185d"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/policy/g1_asap_policy_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/policy/g1_asap_policy_cfg.py",
+      "sha256": "4515e0fafe7d13eda0b427e9626f436cbf4ff7ef3ede22bbd1db4b21284f4493"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/policy/g1_beyondmimic_policy_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/policy/g1_beyondmimic_policy_cfg.py",
+      "sha256": "9032443b8e508cc477d564813b823442fbecc1360ffbd65ffb0b4e046ece36c4"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/policy/g1_h2h_policy_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/policy/g1_h2h_policy_cfg.py",
+      "sha256": "76168af4ce74f54cda3930859ee9890186bf4c52b461caf2088a7bfa835ea9ee"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/policy/g1_kungfubot_policy_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/policy/g1_kungfubot_policy_cfg.py",
+      "sha256": "04f960b8d110989f627edad5d31f0adf334d749d80b003fa54e397508710377d"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/policy/g1_protomotions_tracker_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/policy/g1_protomotions_tracker_cfg.py",
+      "sha256": "8b8c8cdf535eb5d6bdf1b76ab0d01d6076060e0d0978cbce82e7de9ab812bfe6"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/policy/g1_smooth_policy_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/policy/g1_smooth_policy_cfg.py",
+      "sha256": "3f980b5321578abd17027f7e055fcb45a3d7fc4b1c077b15c27cc665faccdce8"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/policy/g1_twist_policy_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/policy/g1_twist_policy_cfg.py",
+      "sha256": "c1fb96cf7f74985ba7e103dc0f7de75dc259b6d967a836b7267ac5527f2b006e"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/g1/policy/g1_unitree_policy_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/g1/policy/g1_unitree_policy_cfg.py",
+      "sha256": "f57d5c62aff36fc61bdb85f7c8d6bcf18cc4b5c3fee6932eae280d352cfec849"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/global_path.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/global_path.py",
+      "sha256": "303ca5d2b275ecc2654d3b78adf6729b301a8d554f4a0b577d0312bc62bbbd6e"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/__init__.py",
+      "sha256": "a2d2548ebbd3857fa77908b5a82292d7a0d2e6439128012dc32dc9814be878f0"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/ctrl/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/ctrl/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/ctrl/h1_motion_ctrl_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/ctrl/h1_motion_ctrl_cfg.py",
+      "sha256": "b78ab3c7f5b9b703a4fd04a6a5ab88b4ed6a65ff3764ec2bfdf6ee934453dc39"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/env/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/env/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/env/h1_dummy_env_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/env/h1_dummy_env_cfg.py",
+      "sha256": "a541ac18d1720c98897b60258e2a3d25a2aadffa15c735a89ef057e1b65698a9"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/env/h1_env_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/env/h1_env_cfg.py",
+      "sha256": "3264e809da071a881e48a30dc3a355bfc668b2710e5c0c80feb84462a7b3d0a9"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/env/h1_mujuco_env_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/env/h1_mujuco_env_cfg.py",
+      "sha256": "3586a22dffcf73c6a7c6fa6550fc9e5a41044e2779998a522ffef471d8394b51"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/env/h1_real_env_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/env/h1_real_env_cfg.py",
+      "sha256": "f2453df1e1682f34a22d2024d0d2286ce4145762d962138e17b9c68e9961d31b"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/h1_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/h1_cfg.py",
+      "sha256": "12f5d65e70a31963b39961883d4bc4ac97a3a3fb5fd8cab3036b5eaa15a6171d"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/h1_custom_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/h1_custom_cfg.py",
+      "sha256": "d4885889e3732d70a5fcd6c5d3d55f09142a994a4debcf0d8561a46e58c50e07"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/policy/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/policy/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/policy/h1_h2h_policy_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/policy/h1_h2h_policy_cfg.py",
+      "sha256": "bbf54bde7666aebe2615d644bce918415cadbd5fcb9cd954c12e94693dbd54fa"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/policy/h1_smooth_policy_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/policy/h1_smooth_policy_cfg.py",
+      "sha256": "8db2849a43b7d8ef57ec230e765b74604ca49e4104c21498a95a3a7ebcb688bb"
+    },
+    {
+      "source": "RoboJuDo/robojudo/config/h1/policy/h1_unitree_policy_cfg.py",
+      "destination": "vendor/RoboJuDo/robojudo/config/h1/policy/h1_unitree_policy_cfg.py",
+      "sha256": "05245fbeb0e25f41090c029d94189efc38341358df957f0285426dcbe800fe74"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/__init__.py",
+      "sha256": "b13d739f061700787639218b23a0cc62049dc7e1fc8203ed0ec7106bb0beef16"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/base_ctrl.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/base_ctrl.py",
+      "sha256": "36716da9bfa15d6b4c30c3621c28e817a00970bdbc4f48a3dabdcb7cb98b32aa"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/beyondmimic_ctrl.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/beyondmimic_ctrl.py",
+      "sha256": "434c7a697f0952c600d49ff3d2b6d9e29f41140fb8d85877fc7446e9db179a38"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/ctrl_cfgs.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/ctrl_cfgs.py",
+      "sha256": "d529232eaffd9e0ed1485b527514c73fdf08307c8bb0e5bc09b9bd060627449c"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/ctrl_manager.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/ctrl_manager.py",
+      "sha256": "d793c9b644bcfa59e8887695619ef7d761b15b2593e75a137c8c542f6f9e9c16"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/joystick_ctrl.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/joystick_ctrl.py",
+      "sha256": "337d9b13dc35235a03dd96e3b6d3ceecbe50f223bc0273039c7b4ac56069a148"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/keyboard_ctrl.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/keyboard_ctrl.py",
+      "sha256": "93270999d0f022290b4ca64b5db53bd97f768d0836d7a0ff71798474ad83ee03"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/motion_ctrl.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/motion_ctrl.py",
+      "sha256": "e63ce9203fcd48008dfd81982b76b0a4cd2091912f15bc3d27a58d4ae2c6540d"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/motion_h2h_ctrl.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/motion_h2h_ctrl.py",
+      "sha256": "ca089e6f35f3c7c59919bba7ddb01bfc62abbeae71f9724b50bdb67844e34cb3"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/motion_kungfubot_ctrl.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/motion_kungfubot_ctrl.py",
+      "sha256": "00807b2c4bf862a83a00ae175305408d4c0309e9c5e422f6f00274b8914cd205"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/motion_twist_ctrl.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/motion_twist_ctrl.py",
+      "sha256": "984025a562b2ea4238eb5025800d97b7ab470f9880bde4d4f20c4b9d78ad0532"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/twist_redis_ctrl.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/twist_redis_ctrl.py",
+      "sha256": "44c092b6ac540a2a26188adee9ac6d0ddd47e09a18ac8230cbe7dd9a37260ce1"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/unitree_ctrl.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/unitree_ctrl.py",
+      "sha256": "47a413c3bd42fd2f4800976983f155d44bcd240127fb7c4c3bacd79b491e4dc2"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/utils/joystick.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/utils/joystick.py",
+      "sha256": "faa03c3e2c4ba77e6feabfcb11a420c8aaa016578edf7bf878aee32c0eef4e29"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/utils/keyboard.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/utils/keyboard.py",
+      "sha256": "e032e3f294ec4a684c1131351bd70f9d6237b42a1fb1e15a920a70c3138149bd"
+    },
+    {
+      "source": "RoboJuDo/robojudo/controller/utils/motion_gui.py",
+      "destination": "vendor/RoboJuDo/robojudo/controller/utils/motion_gui.py",
+      "sha256": "c139e6ccc49788cdf93d83834906a017ebeb15618b0d87c2dc2e45b00f71fed7"
+    },
+    {
+      "source": "RoboJuDo/robojudo/environment/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/environment/__init__.py",
+      "sha256": "f54d253f98f9824ae24e57dc6d7c57a2dbc735b8c3448755be2cf32d92afda76"
+    },
+    {
+      "source": "RoboJuDo/robojudo/environment/base_env.py",
+      "destination": "vendor/RoboJuDo/robojudo/environment/base_env.py",
+      "sha256": "94a3332a26735c7c666814a08c9875f3a49c65f4760ab4a1dda19f0192416267"
+    },
+    {
+      "source": "RoboJuDo/robojudo/environment/dummy_env.py",
+      "destination": "vendor/RoboJuDo/robojudo/environment/dummy_env.py",
+      "sha256": "d4377533ae5f99af235ef6c4abd020d1b7e483c254c650becf855cea9d43737f"
+    },
+    {
+      "source": "RoboJuDo/robojudo/environment/env_cfgs.py",
+      "destination": "vendor/RoboJuDo/robojudo/environment/env_cfgs.py",
+      "sha256": "fda00113a38742ffd28248648e55e394371edd41767b53718ada53a2dfc6df81"
+    },
+    {
+      "source": "RoboJuDo/robojudo/environment/mujoco_env.py",
+      "destination": "vendor/RoboJuDo/robojudo/environment/mujoco_env.py",
+      "sha256": "a44417538217bb929ba08697736fddfe3236472006584c2fce2f77e12e11a942"
+    },
+    {
+      "source": "RoboJuDo/robojudo/environment/unitree_cpp_env.py",
+      "destination": "vendor/RoboJuDo/robojudo/environment/unitree_cpp_env.py",
+      "sha256": "53e735976995f571f76d0bc7b101e8f777d7e7637df369f0d38ce1e4003b2c0f"
+    },
+    {
+      "source": "RoboJuDo/robojudo/environment/unitree_env.py",
+      "destination": "vendor/RoboJuDo/robojudo/environment/unitree_env.py",
+      "sha256": "5c3816eef7d540835e544bb69b816c1ef61ff3f4620ba832356ba12461de1a78"
+    },
+    {
+      "source": "RoboJuDo/robojudo/environment/utils/mujoco_viz.py",
+      "destination": "vendor/RoboJuDo/robojudo/environment/utils/mujoco_viz.py",
+      "sha256": "0e2a09abd603d447f66961b00dd5466e204e07ba0f1b5d56b00b11dd62ca1a06"
+    },
+    {
+      "source": "RoboJuDo/robojudo/environment/utils/unitree_command.py",
+      "destination": "vendor/RoboJuDo/robojudo/environment/utils/unitree_command.py",
+      "sha256": "ee53142ddd91f14d85b95f222bb460f44ad10d56e90de778aa238db42229057a"
+    },
+    {
+      "source": "RoboJuDo/robojudo/environment/utils/unitree_rotation.py",
+      "destination": "vendor/RoboJuDo/robojudo/environment/utils/unitree_rotation.py",
+      "sha256": "aeac704a5977f1d87e63b53513c87217f1f9460f22444b779acd82a03d4ab765"
+    },
+    {
+      "source": "RoboJuDo/robojudo/pipeline/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/pipeline/__init__.py",
+      "sha256": "b728e31640d5a1f0918e227661619a1c83eb84d616730f8d95e8abe861700338"
+    },
+    {
+      "source": "RoboJuDo/robojudo/pipeline/base_pipeline.py",
+      "destination": "vendor/RoboJuDo/robojudo/pipeline/base_pipeline.py",
+      "sha256": "236179502873bc99dba96e98890dc528ee64dd96e5ea4250628d4ba8a4149f02"
+    },
+    {
+      "source": "RoboJuDo/robojudo/pipeline/pipeline_cfgs.py",
+      "destination": "vendor/RoboJuDo/robojudo/pipeline/pipeline_cfgs.py",
+      "sha256": "0ba7e2a07fd9e1ba6d2e060d9cc1553e5369b98ec397de2e1f9644a3bb689e95"
+    },
+    {
+      "source": "RoboJuDo/robojudo/pipeline/rl_loco_mimic_pipeline.py",
+      "destination": "vendor/RoboJuDo/robojudo/pipeline/rl_loco_mimic_pipeline.py",
+      "sha256": "943c7bbd52d97d76ec57c1cc2363df2a7e3a8d5f1235a3eb97e1fb814da406ea"
+    },
+    {
+      "source": "RoboJuDo/robojudo/pipeline/rl_multi_policy_pipeline.py",
+      "destination": "vendor/RoboJuDo/robojudo/pipeline/rl_multi_policy_pipeline.py",
+      "sha256": "d764bd5223bcb43ff87e09c8fdc1c6308576fa7dd430e22a7941aaed099a5b98"
+    },
+    {
+      "source": "RoboJuDo/robojudo/pipeline/rl_pipeline.py",
+      "destination": "vendor/RoboJuDo/robojudo/pipeline/rl_pipeline.py",
+      "sha256": "e383ad783dc3ae2ea07f1ab460849684140499c281f9dcaf6edad01971cd5ac0"
+    },
+    {
+      "source": "RoboJuDo/robojudo/policy/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/policy/__init__.py",
+      "sha256": "9fed4a4403b60904acb4f75be6d0c1b2c82e68a70d3a3c20ddd23365e2b1397c"
+    },
+    {
+      "source": "RoboJuDo/robojudo/policy/amo_policy.py",
+      "destination": "vendor/RoboJuDo/robojudo/policy/amo_policy.py",
+      "sha256": "b0ee6be14a57143bf972255e07fa7387297f265948bb46789cff167537370ea8"
+    },
+    {
+      "source": "RoboJuDo/robojudo/policy/asap_policy.py",
+      "destination": "vendor/RoboJuDo/robojudo/policy/asap_policy.py",
+      "sha256": "3755fe8b6f06a904de95fbccb9bc04f175e382ab090dc46cd7c840b177ba8713"
+    },
+    {
+      "source": "RoboJuDo/robojudo/policy/base_policy.py",
+      "destination": "vendor/RoboJuDo/robojudo/policy/base_policy.py",
+      "sha256": "2d85144f84142ff61d6be361ee118123a9e8864bf818ffab57d3126fdf38b342"
+    },
+    {
+      "source": "RoboJuDo/robojudo/policy/beyondmimic_policy.py",
+      "destination": "vendor/RoboJuDo/robojudo/policy/beyondmimic_policy.py",
+      "sha256": "469880ac963123eba8cef56ff83916b90ca77a3d67384ea6fc69a9c2bdee61e6"
+    },
+    {
+      "source": "RoboJuDo/robojudo/policy/h2h_student_policy.py",
+      "destination": "vendor/RoboJuDo/robojudo/policy/h2h_student_policy.py",
+      "sha256": "eac2d633417ab3e7ac7896cdf8095a97a93b4f7131ac197d47aef312178c5ef8"
+    },
+    {
+      "source": "RoboJuDo/robojudo/policy/kungfubot_policy.py",
+      "destination": "vendor/RoboJuDo/robojudo/policy/kungfubot_policy.py",
+      "sha256": "12943b2e5cc82d59b436ddb01ab379b4cef1412ceceb7c074afd6d7cb82c4ac9"
+    },
+    {
+      "source": "RoboJuDo/robojudo/policy/policy_cfgs.py",
+      "destination": "vendor/RoboJuDo/robojudo/policy/policy_cfgs.py",
+      "sha256": "f82f17b112c392d7a89abe695d974d350e7c058443654ed51e248060d77957c3"
+    },
+    {
+      "source": "RoboJuDo/robojudo/policy/protomotions_tracker_policy.py",
+      "destination": "vendor/RoboJuDo/robojudo/policy/protomotions_tracker_policy.py",
+      "sha256": "c0e9454fbc07cf5d13be5c5586e5d78d93ca4f7d0fa895015c97254ec53f36a4"
+    },
+    {
+      "source": "RoboJuDo/robojudo/policy/smooth_policy.py",
+      "destination": "vendor/RoboJuDo/robojudo/policy/smooth_policy.py",
+      "sha256": "1358b180617b8b8235eaf42afbfec9a998051475ce8601e97820a337067ef33e"
+    },
+    {
+      "source": "RoboJuDo/robojudo/policy/twist_policy.py",
+      "destination": "vendor/RoboJuDo/robojudo/policy/twist_policy.py",
+      "sha256": "29d300cf0d7b06ae9242d2cd3d76e9a80529da305a8a892313dd375908bb9f6f"
+    },
+    {
+      "source": "RoboJuDo/robojudo/policy/unitree_policy.py",
+      "destination": "vendor/RoboJuDo/robojudo/policy/unitree_policy.py",
+      "sha256": "8a504218a7a3cef3ec04562ba0bef03ef0e102d297c1323162df2f2f5c53f3b8"
+    },
+    {
+      "source": "RoboJuDo/robojudo/policy/utils/utils_h2h.py",
+      "destination": "vendor/RoboJuDo/robojudo/policy/utils/utils_h2h.py",
+      "sha256": "d3c7a0be3299307103ec25048996a0ba3a63c8de8e0d90a40ac29f18eaf08ea5"
+    },
+    {
+      "source": "RoboJuDo/robojudo/tools/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/tools/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "RoboJuDo/robojudo/tools/debug_log.py",
+      "destination": "vendor/RoboJuDo/robojudo/tools/debug_log.py",
+      "sha256": "ba35f4e02b66a2030ebe38279ecb9ff546d12ab3ecf729a793b54952540eab00"
+    },
+    {
+      "source": "RoboJuDo/robojudo/tools/dof.py",
+      "destination": "vendor/RoboJuDo/robojudo/tools/dof.py",
+      "sha256": "c6e7478b96336fff312db8ce60d0dc2741e98b9c73e5700caa612212c051ba88"
+    },
+    {
+      "source": "RoboJuDo/robojudo/tools/kinematics.py",
+      "destination": "vendor/RoboJuDo/robojudo/tools/kinematics.py",
+      "sha256": "b02f71d24a3c489be14f9290d4deba42d3949c2ce12dd7814d546a38477a8147"
+    },
+    {
+      "source": "RoboJuDo/robojudo/tools/retarget.py",
+      "destination": "vendor/RoboJuDo/robojudo/tools/retarget.py",
+      "sha256": "80f3039e4f49957bc0bc89d3bdeb1b23f114e6ba559a1bcb3c0ce1d6d036803c"
+    },
+    {
+      "source": "RoboJuDo/robojudo/tools/tool_cfgs.py",
+      "destination": "vendor/RoboJuDo/robojudo/tools/tool_cfgs.py",
+      "sha256": "5c5df694d2e42b52d98cd0438c7d27000805bf48b76c686ab93b19830472a8ed"
+    },
+    {
+      "source": "RoboJuDo/robojudo/tools/zed_odometry.py",
+      "destination": "vendor/RoboJuDo/robojudo/tools/zed_odometry.py",
+      "sha256": "efaa3a9d0ffc1646d81171eb42bc6b3eb3e01b76953db86d63a10d6899ab5f64"
+    },
+    {
+      "source": "RoboJuDo/robojudo/utils/__init__.py",
+      "destination": "vendor/RoboJuDo/robojudo/utils/__init__.py",
+      "sha256": "6e1284380eb5cb71b26882e2aeb49f061db9f98fbaa402702d2a0a7bf5db3fd2"
+    },
+    {
+      "source": "RoboJuDo/robojudo/utils/hugwbc_command.py",
+      "destination": "vendor/RoboJuDo/robojudo/utils/hugwbc_command.py",
+      "sha256": "1a56fdf84def65078f7c67dae845efffe427fe52c4e7338217feda168d5c1ea7"
+    },
+    {
+      "source": "RoboJuDo/robojudo/utils/logger.py",
+      "destination": "vendor/RoboJuDo/robojudo/utils/logger.py",
+      "sha256": "10da59c47c401c1d5e5f9969b05389c52e800f7d5b48f728cdf0262cdce5bc7a"
+    },
+    {
+      "source": "RoboJuDo/robojudo/utils/module_registry.py",
+      "destination": "vendor/RoboJuDo/robojudo/utils/module_registry.py",
+      "sha256": "943b447c8adb7d32c212ef9d08fdef553c99b77a77a4ed95bd58c4926763ce9b"
+    },
+    {
+      "source": "RoboJuDo/robojudo/utils/motion_utils.py",
+      "destination": "vendor/RoboJuDo/robojudo/utils/motion_utils.py",
+      "sha256": "6364042784ed1011f309fde1696bab998c05c6c3cb4f0f2fcceae83d5163917b"
+    },
+    {
+      "source": "RoboJuDo/robojudo/utils/progress.py",
+      "destination": "vendor/RoboJuDo/robojudo/utils/progress.py",
+      "sha256": "cbf732bce6f7907fb4225c18f521ea58eb6aac5121d09f74d2761eb92e9a9816"
+    },
+    {
+      "source": "RoboJuDo/robojudo/utils/rotation.py",
+      "destination": "vendor/RoboJuDo/robojudo/utils/rotation.py",
+      "sha256": "2a7c36576ca3db36ca81e7a1cd748f45868bd901c73e6c20e50169804b140007"
+    },
+    {
+      "source": "RoboJuDo/robojudo/utils/step_timer.py",
+      "destination": "vendor/RoboJuDo/robojudo/utils/step_timer.py",
+      "sha256": "e78fbfcacc4d631599b704cedbb9a1d2ced80e70cde5ad3a11730938da2b8024"
+    },
+    {
+      "source": "RoboJuDo/robojudo/utils/util_func.py",
+      "destination": "vendor/RoboJuDo/robojudo/utils/util_func.py",
+      "sha256": "0c312a3aeb912edee3361ddaba090c5e03270270453b3c265b8d8eed79950541"
+    },
+    {
+      "source": "RoboJuDo/robojudo/utils/util_func_torch.py",
+      "destination": "vendor/RoboJuDo/robojudo/utils/util_func_torch.py",
+      "sha256": "c49fd4fb29afd420dd5f7384efe22e67b03351afa7b249e8676787ebb2e30a3e"
+    },
+    {
+      "source": "projects/robojudo/force_track_policy.py",
+      "destination": "brace_deploy/force_track_policy.py",
+      "sha256": "9448b49b4d057c56f200aca4b81097ca27d7eee2ef17f0b3b36fd993d8874812"
+    },
+    {
+      "source": "projects/robojudo/xpriv_goal_estimator.py",
+      "destination": "brace_deploy/xpriv_goal_estimator.py",
+      "sha256": "90198b71064d0cbeb031befad603bffec7aeab8da3f7212cee8021ff41694c8e"
+    },
+    {
+      "source": "projects/robojudo/mcc_force_estimator.py",
+      "destination": "brace_deploy/mcc_force_estimator.py",
+      "sha256": "41281a1043c6bf873a79251d0974a2ccd081deb2bfd86c7fa01bc83549cde992"
+    },
+    {
+      "source": "projects/robojudo/dex3_grip.py",
+      "destination": "brace_deploy/dex3_grip.py",
+      "sha256": "f00b472a2e826d36f3c59bb3fa773147cafe4e2fe1d5a7b7cb93f77f4c2630ca"
+    },
+    {
+      "source": "projects/robojudo/sim_terrain.py",
+      "destination": "brace_deploy/sim_terrain.py",
+      "sha256": "8e20155e58a4f5235a43dd0c73e9932497a43b658613cb32728007a117660210"
+    },
+    {
+      "source": "projects/robojudo/run_robojudo_force_track.py",
+      "destination": "brace_deploy/runner.py",
+      "sha256": "724c40137a1e7fb5fb6feb3486c6d8a4c2669305c85d4a333520503e357fbafa"
+    },
+    {
+      "source": "projects/robojudo/record_force_track_vr.py",
+      "destination": "brace_deploy/record.py",
+      "sha256": "d19361daffe494f75957c8243e7f38b63828b80e9406d7950985ca47cf1135b5"
+    },
+    {
+      "source": "projects/g1_mimic_teleop/g1_mimic_teleop/fk.py",
+      "destination": "brace_deploy/fk.py",
+      "sha256": "e50e780d04b894fa53c4c3a3ab4eac96ec5dd353f25d7b131b9fce265c8a4bda"
+    },
+    {
+      "source": "projects/g1_mimic_teleop/g1_mimic_teleop/motion_sources.py",
+      "destination": "brace_deploy/motion_sources.py",
+      "sha256": "4bb6d764c33c1baf63ce10d6073a0c806780f2005734b2af5b2b57c56c085e55"
+    },
+    {
+      "source": "ProtoMotions/deployment/motion_utils.py",
+      "destination": "brace_deploy/motion_utils.py",
+      "sha256": "deceb6a71e98c80bded500d4b69e596b9478eb9742f1cb7fb5517e44c5fb37a2"
+    },
+    {
+      "source": "ProtoMotions/deployment/state_utils.py",
+      "destination": "brace_deploy/state_utils.py",
+      "sha256": "d57d7bd3d08c9b99bc819b407a90be6e2bc12cf229b058cb2eeade041726094f"
+    },
+    {
+      "source": "extras/motion_tracking/sim2real/teleop/xrobot_teleop_to_pose_zmq_server.py",
+      "destination": "deployment/pico/xrobot_teleop_to_pose_zmq_server.py",
+      "sha256": "8aef75e92e34e2a3245d7dc0bbbd9b19f38aac27f64f3dbb2a4a93d64217e471"
+    },
+    {
+      "source": "extras/motion_tracking/sim2real/teleop/default_mimic_obs.py",
+      "destination": "deployment/pico/default_mimic_obs.py",
+      "sha256": "d9e3726077aba72ff1e4f8dddadde7f337a17e2561652d3ad30f02267e762cdb"
+    },
+    {
+      "source": "XRoboToolkit-PC-Service-Pybind/CMakeLists.txt",
+      "destination": "vendor/XRoboToolkit-PC-Service-Pybind/CMakeLists.txt",
+      "sha256": "d92d1e537982ad4748d984ee5f2b9e699021c3683661d606085bb5d7152bdf01"
+    },
+    {
+      "source": "XRoboToolkit-PC-Service-Pybind/LICENSE",
+      "destination": "vendor/XRoboToolkit-PC-Service-Pybind/LICENSE",
+      "sha256": "d5f3ff3a0bfd3d623c27003f3b9280fab5516365d7347f648f8046847b768edb"
+    },
+    {
+      "source": "XRoboToolkit-PC-Service-Pybind/bindings/py_bindings.cpp",
+      "destination": "vendor/XRoboToolkit-PC-Service-Pybind/bindings/py_bindings.cpp",
+      "sha256": "551f1102423d471d14acdee60626b5cc59c9e436fa321ede01562641de570d04"
+    },
+    {
+      "source": "XRoboToolkit-PC-Service-Pybind/include/PXREARobotSDK.h",
+      "destination": "vendor/XRoboToolkit-PC-Service-Pybind/include/PXREARobotSDK.h",
+      "sha256": "4665952f6505d721fadff1c442fbed7fb3d0cc97637f3f18bdb75dac838f3dae"
+    },
+    {
+      "source": "XRoboToolkit-PC-Service-Pybind/include/nlohmann/json.hpp",
+      "destination": "vendor/XRoboToolkit-PC-Service-Pybind/include/nlohmann/json.hpp",
+      "sha256": "9bea4c8066ef4a1c206b2be5a36302f8926f7fdc6087af5d20b417d0cf103ea6"
+    },
+    {
+      "source": "XRoboToolkit-PC-Service-Pybind/include/nlohmann/json_fwd.hpp",
+      "destination": "vendor/XRoboToolkit-PC-Service-Pybind/include/nlohmann/json_fwd.hpp",
+      "sha256": "5cefbba751baf5243033fd894c70be9b37103d64b3d3a959e4173197d71137b9"
+    },
+    {
+      "source": "XRoboToolkit-PC-Service-Pybind/pyproject.toml",
+      "destination": "vendor/XRoboToolkit-PC-Service-Pybind/pyproject.toml",
+      "sha256": "3f118b24fc48849d8d8aa09e1ff1780b5d04a2c64c1a78b6f63f7cc7589d36ac"
+    },
+    {
+      "source": "XRoboToolkit-PC-Service-Pybind/setup.py",
+      "destination": "vendor/XRoboToolkit-PC-Service-Pybind/setup.py",
+      "sha256": "a632379d08dcddea149593b86b194a5eaa5b449feb6d40024c72169703aa04dc"
+    },
+    {
+      "source": "RoboJuDo/packages/unitree_cpp/pyproject.toml",
+      "destination": "vendor/RoboJuDo/packages/unitree_cpp/pyproject.toml",
+      "sha256": "f481b304c8231235295456d27b376b5b5b2aa73363b31cfee2ba465dbc215886"
+    },
+    {
+      "source": "RoboJuDo/packages/unitree_cpp/CMakeLists.txt",
+      "destination": "vendor/RoboJuDo/packages/unitree_cpp/CMakeLists.txt",
+      "sha256": "5a6d55bf144c89782ce2a9c7a22ba1d21fef949b3bc6a975e70fa3325d351b23"
+    },
+    {
+      "source": "RoboJuDo/packages/unitree_cpp/example/unitree_cpp_env.py",
+      "destination": "vendor/RoboJuDo/packages/unitree_cpp/example/unitree_cpp_env.py",
+      "sha256": "5797ae0237a3073d19a075c1e74f9ca21ffda0983b185d3f0113a167de9609da"
+    },
+    {
+      "source": "RoboJuDo/packages/unitree_cpp/example/requirements.txt",
+      "destination": "vendor/RoboJuDo/packages/unitree_cpp/example/requirements.txt",
+      "sha256": "2f00c266c71eae95c9183200be43f78ab1d3fac7f325cc341fca6e73028ac7b6"
+    },
+    {
+      "source": "RoboJuDo/packages/unitree_cpp/example/config.py",
+      "destination": "vendor/RoboJuDo/packages/unitree_cpp/example/config.py",
+      "sha256": "e10b2e65edbd326d593710a7e46b689bc182f220f14404eb258319402e5e1672"
+    },
+    {
+      "source": "RoboJuDo/packages/unitree_cpp/src/unitree_controller.hpp",
+      "destination": "vendor/RoboJuDo/packages/unitree_cpp/src/unitree_controller.hpp",
+      "sha256": "58416be9dfb3dc11774eaf62bd35dfad615328a2e3bcd22439bcc5ed3a640746"
+    },
+    {
+      "source": "RoboJuDo/packages/unitree_cpp/src/unitree_controller.cpp",
+      "destination": "vendor/RoboJuDo/packages/unitree_cpp/src/unitree_controller.cpp",
+      "sha256": "2b1be567a6e62f4185860697af3f487ff13ae781d9d68878d22af10b26e2303e"
+    },
+    {
+      "source": "RoboJuDo/packages/unitree_cpp/src/py_binding.cpp",
+      "destination": "vendor/RoboJuDo/packages/unitree_cpp/src/py_binding.cpp",
+      "sha256": "99f1b15ba031c414a9f62802f3bccf14891297e5ab3d392b46ff574817f162b4"
+    },
+    {
+      "source": "RoboJuDo/packages/unitree_cpp/src/unitree_cpp/__init__.py",
+      "destination": "vendor/RoboJuDo/packages/unitree_cpp/src/unitree_cpp/__init__.py",
+      "sha256": "a8cf62e8145e5f3f9656f90d6470f2a60e2f7cf8d7706db70f98b3596f942cff"
+    },
+    {
+      "source": "extras/motion_tracking/sim2real/teleop/list_teleop_devices.py",
+      "destination": "deployment/pico/list_teleop_devices.py",
+      "sha256": "b146e3928990d0bdb24f72672d05742272664ea9832065c34f6748bba905620c"
+    }
+  ],
+  "notes": [
+    "Source hashes identify the imported local snapshot before release refactoring.",
+    "RoboJuDo includes local motor-torque feedback and initial-IMU guards.",
+    "XRoboToolkit binding includes the local frame-callback patch."
+  ],
+  "frameworks": [
+    {
+      "name": "RoboJuDo",
+      "repository": "https://github.com/HansZ8/RoboJuDo",
+      "commit": "ed7601fec766070bcd8de0b302b305a5aa73b06c",
+      "license": "CC-BY-4.0",
+      "local_changes_included": true
+    },
+    {
+      "name": "XRoboToolkit-PC-Service-Pybind",
+      "repository": "https://github.com/Axellwppr/XRoboToolkit-PC-Service-Pybind",
+      "commit": "a7ae949849ef335f0fa7bbef1e741c5b35e2124e",
+      "license": "MIT",
+      "local_changes_included": true
+    }
+  ],
+  "release_changes": [
+    "Package local deployment adapters as brace_deploy with repository-relative assets and ordinary package imports.",
+    "Preserve local RoboJuDo motor torque feedback and XR frame callback support.",
+    "Validate checkpoint joint/body/gain contracts and require resolved brace configuration before opening a driver.",
+    "Fail on invalid inference values, unavailable requested estimators, and goal estimation errors.",
+    "Use current reference pose for brace/keypoint goals and clear cached goals when wrench is released.",
+    "Latch stream watchdog/tracking-loss and queued PICO stop events.",
+    "Support finite headless MuJoCo deployment checks and loopback replay.",
+    "Preserve transport damping shutdown during preparation and runner exceptions.",
+    "Update native unitree_cpp build metadata.",
+    "Run a complete inference during policy preflight and resolve default VR/FK assets from the release tree.",
+    "Remove a host-only MuJoCo viewer keyword for compatibility with the published viewer package."
+  ]
+}

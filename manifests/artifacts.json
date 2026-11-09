@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "scope": "public models and procedural execution fixture; full training data is external",
+  "public_release_complete": true,
+  "files": [
+    {
+      "path": "artifacts/student/compiled_models/unified_pipeline.onnx",
+      "bytes": 31103500,
+      "sha256": "6d6e8bfff1f47c3f549a7ff0de24e475a112bebd32f0e7cd1dcf5d20036e29b5",
+      "url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/3be8f4d5910bdb80c8692701b0b9c0567cd566c1/artifacts/student/compiled_models/unified_pipeline.onnx"
+    },
+    {
+      "path": "artifacts/student/compiled_models/unified_pipeline.yaml",
+      "bytes": 10324,
+      "sha256": "8e0aefdcb2f79b3b3f5e9a0d9bc1e6cc86dacba8525beef93cae9cbc6aca2683",
+      "url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/3be8f4d5910bdb80c8692701b0b9c0567cd566c1/artifacts/student/compiled_models/unified_pipeline.yaml"
+    },
+    {
+      "path": "artifacts/student/last.ckpt",
+      "bytes": 94286131,
+      "sha256": "7a569def3de62ab4c3e37b3cc9a367ad635af5e28b755006b592594a48eb7d6e",
+      "url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/3be8f4d5910bdb80c8692701b0b9c0567cd566c1/artifacts/student/last.ckpt"
+    },
+    {
+      "path": "artifacts/student/resolved_configs_inference.pt",
+      "bytes": 60309,
+      "sha256": "912557768090460cf65d907ac8065722f3a9a2df353b4536050f32e231aebe9e",
+      "url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/3be8f4d5910bdb80c8692701b0b9c0567cd566c1/artifacts/student/resolved_configs_inference.pt"
+    },
+    {
+      "path": "artifacts/student/resolved_configs_inference.yaml",
+      "bytes": 60761,
+      "sha256": "81777437798890039d67cd9f9c477f8df2174f61b4458ca0ae8b99b989479623",
+      "url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/3be8f4d5910bdb80c8692701b0b9c0567cd566c1/artifacts/student/resolved_configs_inference.yaml"
+    },
+    {
+      "path": "artifacts/teachers/comp/last.ckpt",
+      "bytes": 207585025,
+      "sha256": "a8d1c3bb15b357f5378d74bc3c5a1e4ec29d99346ed86d0a04e51be1b07160d4",
+      "url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/3be8f4d5910bdb80c8692701b0b9c0567cd566c1/artifacts/teachers/comp/last.ckpt"
+    },
+    {
+      "path": "artifacts/teachers/comp/resolved_configs_inference.pt",
+      "bytes": 52389,
+      "sha256": "8e76d090a105230ea3b71af55282992a160a4884360bb54ab61b11fb1678f840",
+      "url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/3be8f4d5910bdb80c8692701b0b9c0567cd566c1/artifacts/teachers/comp/resolved_configs_inference.pt"
+    },
+    {
+      "path": "artifacts/teachers/comp/resolved_configs_inference.yaml",
+      "bytes": 52590,
+      "sha256": "1439c8b0bbf6e187052d55d403d1e87aea37a3b4d817b5dfbae564b09fd0acc4",
+      "url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/3be8f4d5910bdb80c8692701b0b9c0567cd566c1/artifacts/teachers/comp/resolved_configs_inference.yaml"
+    },
+    {
+      "path": "artifacts/teachers/exert/last.ckpt",
+      "bytes": 208650113,
+      "sha256": "cbb388c3e392378b81f65e95f5c41ba9d42901ae6efada213b5fa62054aefe5d",
+      "url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/3be8f4d5910bdb80c8692701b0b9c0567cd566c1/artifacts/teachers/exert/last.ckpt"
+    },
+    {
+      "path": "artifacts/teachers/exert/resolved_configs_inference.pt",
+      "bytes": 61301,
+      "sha256": "ec2de9f4dc27edaf51a2cf807bc01463d8e6bbd6eb55f05e6fb7aceb7a59faaf",
+      "url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/3be8f4d5910bdb80c8692701b0b9c0567cd566c1/artifacts/teachers/exert/resolved_configs_inference.pt"
+    },
+    {
+      "path": "artifacts/teachers/exert/resolved_configs_inference.yaml",
+      "bytes": 60615,
+      "sha256": "cff8e386c36ea1e8cf9e74e66a5e4c33090f61c57dbdd82995b467bec4873142",
+      "url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/3be8f4d5910bdb80c8692701b0b9c0567cd566c1/artifacts/teachers/exert/resolved_configs_inference.yaml"
+    },
+    {
+      "path": "data/motions/smoke.pt",
+      "bytes": 479515,
+      "sha256": "f96cb747b4ea7125a46759b71fd847234f2addbffb7006ed03dfe7ce4d729f6c",
+      "url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/c13c941251246e101407768f08c88a0e464aea62/data/motions/smoke.pt"
+    },
+    {
+      "path": "data/motions/smoke.provenance.json",
+      "bytes": 464,
+      "sha256": "a711766ba75f964689e192b3a5f5a77cc8296b7c354060112acc74a779eba807",
+      "url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/c13c941251246e101407768f08c88a0e464aea62/data/motions/smoke.provenance.json"
+    }
+  ],
+  "public_runtime_release_complete": true,
+  "full_training_data_available": false
+}

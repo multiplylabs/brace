@@ -1,0 +1,1871 @@
+{
+  "upstream": "https://github.com/multiplylabs/ProtoMotions",
+  "upstream_commit": "93f47b61fb3084bf14c3bed9b3d35fb7dd44ac16",
+  "source_files": [
+    {
+      "path": "tasks/__init__.py",
+      "origin": "projects/robust_wbc/tasks/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/force_dual/context.py",
+      "origin": "projects/robust_wbc/tasks/force_dual/context.py",
+      "sha256": "be0c7fb184cdeecfb316fb97645314a4fd671f8ce366e5fe6dcdf0f90e6dcaef"
+    },
+    {
+      "path": "tasks/force_dual/__init__.py",
+      "origin": "projects/robust_wbc/tasks/force_dual/__init__.py",
+      "sha256": "6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1"
+    },
+    {
+      "path": "tasks/force_dual/control.py",
+      "origin": "projects/robust_wbc/tasks/force_dual/control.py",
+      "sha256": "1ef5f68f0704f85c95efcced6d42df92369a6f0fb6125489f4d09226d8a99498"
+    },
+    {
+      "path": "tasks/force_dual/obs.py",
+      "origin": "projects/robust_wbc/tasks/force_dual/obs.py",
+      "sha256": "4a87bb05d2cb499087208d50d053d0f252775ae4f7dabf51cfa756b898ae25a4"
+    },
+    {
+      "path": "tasks/cart_pushing/context.py",
+      "origin": "projects/robust_wbc/tasks/cart_pushing/context.py",
+      "sha256": "cd65f948b546b1f0ca9dc29b4408f500a1e058040586dc37a855368a4a32968e"
+    },
+    {
+      "path": "tasks/cart_pushing/__init__.py",
+      "origin": "projects/robust_wbc/tasks/cart_pushing/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/cart_pushing/test_rewards.py",
+      "origin": "projects/robust_wbc/tasks/cart_pushing/test_rewards.py",
+      "sha256": "010f16add73b445589cbce80e6017b9bf3ef968239f3f4697c675b4e1df084da"
+    },
+    {
+      "path": "tasks/cart_pushing/control.py",
+      "origin": "projects/robust_wbc/tasks/cart_pushing/control.py",
+      "sha256": "8fbcc031951f2626f94182064f106a42984fe743212946cfb887e1e20bf3ed4c"
+    },
+    {
+      "path": "tasks/cart_pushing/test_context.py",
+      "origin": "projects/robust_wbc/tasks/cart_pushing/test_context.py",
+      "sha256": "475ae2d2b05bc0a75103dd9ecfc13df6363d1ccef67e05148bfc0bcb233ee7cf"
+    },
+    {
+      "path": "tasks/cart_pushing/obs.py",
+      "origin": "projects/robust_wbc/tasks/cart_pushing/obs.py",
+      "sha256": "9c15e601e35b6c27d62478ab68d8ea1b31f018408ad265782e006919ccd1079e"
+    },
+    {
+      "path": "tasks/cart_pushing/rewards.py",
+      "origin": "projects/robust_wbc/tasks/cart_pushing/rewards.py",
+      "sha256": "f68be7e2da14dc0d627b585641528a274f7d3ddb626fceeb026ef50f4c61086b"
+    },
+    {
+      "path": "tasks/cart_pushing/scene_grip_keypoints.py",
+      "origin": "projects/robust_wbc/tasks/cart_pushing/scene_grip_keypoints.py",
+      "sha256": "0cbe79d38bd76996efb3faf821280656a2bed6391d94065af283e9c8892efe66"
+    },
+    {
+      "path": "tasks/cart_pushing/action.py",
+      "origin": "projects/robust_wbc/tasks/cart_pushing/action.py",
+      "sha256": "146935c2d9ad1a7c8a16a0cd49019f5bf52f03a2e9d7ea7f7d78a21b90b9da66"
+    },
+    {
+      "path": "tasks/common/sonic_obs.py",
+      "origin": "projects/robust_wbc/tasks/common/sonic_obs.py",
+      "sha256": "865e11ea1ba5bfd38ca6ba0dc610b387d7d4421b220fe0eaa594618234262924"
+    },
+    {
+      "path": "tasks/common/keypoint_goal_obs.py",
+      "origin": "projects/robust_wbc/tasks/common/keypoint_goal_obs.py",
+      "sha256": "a6e312d71a839d281e31b7a809019217d3b5f1b6672c847f044cdecd7835274b"
+    },
+    {
+      "path": "tasks/common/distillation_evaluator.py",
+      "origin": "projects/robust_wbc/tasks/common/distillation_evaluator.py",
+      "sha256": "0f7cd654e78bfc792ffd065d763c37754083da54aea2660192eda48b313a4cd9"
+    },
+    {
+      "path": "tasks/common/__init__.py",
+      "origin": "projects/robust_wbc/tasks/common/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/common/historical_obs.py",
+      "origin": "projects/robust_wbc/tasks/common/historical_obs.py",
+      "sha256": "efd224ff2f9a74044afc16a1c415a6f869010cefd86c398cdbf3b76276070372"
+    },
+    {
+      "path": "tasks/common/two_head_distillation.py",
+      "origin": "projects/robust_wbc/tasks/common/two_head_distillation.py",
+      "sha256": "cca02dc6df9c602d97f20b5626f63dfc89e52febd17fcdc96852ab405c9ba9a2"
+    },
+    {
+      "path": "tasks/common/mimic_teacher.py",
+      "origin": "projects/robust_wbc/tasks/common/mimic_teacher.py",
+      "sha256": "6718ad6d6d835403aca2488fbc48b083912a199ec75c45edf3354144a8ff0b92"
+    },
+    {
+      "path": "tasks/common/latent_track.py",
+      "origin": "projects/robust_wbc/tasks/common/latent_track.py",
+      "sha256": "0dfa0310e0949479c624bcf688aec2fbbe65ed8524ab3675a7ec603247b47d95"
+    },
+    {
+      "path": "tasks/common/test_body_masking.py",
+      "origin": "projects/robust_wbc/tasks/common/test_body_masking.py",
+      "sha256": "5c4d2feed0c746426bd78826c5ee8d1982898706de66059d4e7cf618e0a1c02b"
+    },
+    {
+      "path": "tasks/common/gait_rewards.py",
+      "origin": "projects/robust_wbc/tasks/common/gait_rewards.py",
+      "sha256": "864294aeaabdc319593570e238ad7ed286be315570a639ae64927eb34a2be8d9"
+    },
+    {
+      "path": "tasks/common/sonic_teacher.py",
+      "origin": "projects/robust_wbc/tasks/common/sonic_teacher.py",
+      "sha256": "9513cff6feb425d95c2ac8c40e651b2241c58594d856788bd4a12c556f8f6de2"
+    },
+    {
+      "path": "tasks/common/force_aware_distillation.py",
+      "origin": "projects/robust_wbc/tasks/common/force_aware_distillation.py",
+      "sha256": "35027e4014e0747e8a8c2bc284a89a18f15ee042ec22d39b6edd5faf755251ff"
+    },
+    {
+      "path": "tasks/common/sonic_upper_body_rewards.py",
+      "origin": "projects/robust_wbc/tasks/common/sonic_upper_body_rewards.py",
+      "sha256": "4b583b1a1d6dbe56c6a5f4aa5e7e7c438adeffc0049cb363b9194ef693e7559c"
+    },
+    {
+      "path": "tasks/common/flow_base_decoder.py",
+      "origin": "projects/robust_wbc/tasks/common/flow_base_decoder.py",
+      "sha256": "b4c50ebdc8f3a64c2ff94cb4d826523480244e3a5906bf908c6a59b58da0b766"
+    },
+    {
+      "path": "tasks/common/two_head_extrinsics_track.py",
+      "origin": "projects/robust_wbc/tasks/common/two_head_extrinsics_track.py",
+      "sha256": "067a3b0fa134cb3fa1e82f43ed9ebe3b0185b923a3b46c4df1f8a3915a8544bd"
+    },
+    {
+      "path": "tasks/common/terrain_conforming_obs.py",
+      "origin": "projects/robust_wbc/tasks/common/terrain_conforming_obs.py",
+      "sha256": "2d5e491b1c3df6a0f11627be8d9ec7b7a498c310e89ca1339dfc80587e1e84ac"
+    },
+    {
+      "path": "tasks/common/distillation.py",
+      "origin": "projects/robust_wbc/tasks/common/distillation.py",
+      "sha256": "e8c008a2aa457083f57b5f32ea253929d184536b0705903e091f24250ee5200f"
+    },
+    {
+      "path": "tasks/common/smoothness_rewards.py",
+      "origin": "projects/robust_wbc/tasks/common/smoothness_rewards.py",
+      "sha256": "5b6de6530b8ad4fe6300967aee31c7227c77e96e4e94b10319fbd11d6b4d48c7"
+    },
+    {
+      "path": "tasks/common/adaptation_module.py",
+      "origin": "projects/robust_wbc/tasks/common/adaptation_module.py",
+      "sha256": "9898d9b4e0e2022ee600ced4a05063377ed418dfee6920196e7d46251d136db6"
+    },
+    {
+      "path": "tasks/common/two_head_residual_track.py",
+      "origin": "projects/robust_wbc/tasks/common/two_head_residual_track.py",
+      "sha256": "f39fb36ee35a074552f0f88f58ef17c2d6f48d6bd88b5d83bb9faa3c2b29140a"
+    },
+    {
+      "path": "tasks/common/flow_distill.py",
+      "origin": "projects/robust_wbc/tasks/common/flow_distill.py",
+      "sha256": "446f1ac6bc7c6c47f3f5df2c2a4e23ccf84f3763b4f94d207f463e1a5ab85108"
+    },
+    {
+      "path": "tasks/common/adaptive_terminations.py",
+      "origin": "projects/robust_wbc/tasks/common/adaptive_terminations.py",
+      "sha256": "e038e60a036def767bfa67dcb6f5d2feefbbbfebdcf445c7f708defddabd24f4"
+    },
+    {
+      "path": "tasks/common/flow_prior.py",
+      "origin": "projects/robust_wbc/tasks/common/flow_prior.py",
+      "sha256": "d6f9905fc516ca011a231f31a6303c9670cd7fa86690667ef9883e56e1484caf"
+    },
+    {
+      "path": "tasks/common/flow_direct_policy.py",
+      "origin": "projects/robust_wbc/tasks/common/flow_direct_policy.py",
+      "sha256": "52bf0c2f7989982b7c5bdd3e923fe20f85d6dbb8066090676df032c50632ec92"
+    },
+    {
+      "path": "tasks/common/body_masking.py",
+      "origin": "projects/robust_wbc/tasks/common/body_masking.py",
+      "sha256": "6d20c9eeb15bb9bda6ee52b38ebde9a1da7f779f23b5a5f4d3bdb300933dc7dc"
+    },
+    {
+      "path": "tasks/common/flow_prior_rl.py",
+      "origin": "projects/robust_wbc/tasks/common/flow_prior_rl.py",
+      "sha256": "17afecbafd2719bf85d11bb4e01a4670b8fd6cf5917cbe4f3405b87efdf4f88e"
+    },
+    {
+      "path": "tasks/common/multi_teacher.py",
+      "origin": "projects/robust_wbc/tasks/common/multi_teacher.py",
+      "sha256": "e6e0e6acc0ba50c057630df3e68730e2ba7d4ea7b9b89dc6918160f34755756e"
+    },
+    {
+      "path": "tasks/common/flow_base_latent_decoder.py",
+      "origin": "projects/robust_wbc/tasks/common/flow_base_latent_decoder.py",
+      "sha256": "23af64e3319a5f1dcd9682000e7feeabe7b150ee558d7c95f6bae3ad4f61d032"
+    },
+    {
+      "path": "tasks/common/force_cse.py",
+      "origin": "projects/robust_wbc/tasks/common/force_cse.py",
+      "sha256": "c24585ccbec54859706689047f4c7cd26c8394da802de16094f2eb163ffbc9c1"
+    },
+    {
+      "path": "tasks/common/force_latent_track.py",
+      "origin": "projects/robust_wbc/tasks/common/force_latent_track.py",
+      "sha256": "1716c367ba8c978c161e8811ed98136e04e4499910d1833a9d4de1c94b9f8e9b"
+    },
+    {
+      "path": "tasks/common/terrain_conforming_mimic_rewards.py",
+      "origin": "projects/robust_wbc/tasks/common/terrain_conforming_mimic_rewards.py",
+      "sha256": "86bd4643b7687d9a567a9c98a6884da593c54bb9c88cd5b27d7042f4b4aee782"
+    },
+    {
+      "path": "tasks/common/force_action_residual_track.py",
+      "origin": "projects/robust_wbc/tasks/common/force_action_residual_track.py",
+      "sha256": "f7ceb0e127af6b453b8a655f96a165d2784b0e14c383a4cb568ee832e8a1bd5d"
+    },
+    {
+      "path": "tasks/force_track/whole_body_ik.py",
+      "origin": "projects/robust_wbc/tasks/force_track/whole_body_ik.py",
+      "sha256": "4a1333c010e53d8800a506774068dbc11b524cc655ac52916a285821cd8a7fc3"
+    },
+    {
+      "path": "tasks/force_track/context.py",
+      "origin": "projects/robust_wbc/tasks/force_track/context.py",
+      "sha256": "2d44b907a29ee824fd98c9c020d513cae246cb9ccb0d88167fbc8fa750ca5f30"
+    },
+    {
+      "path": "tasks/force_track/__init__.py",
+      "origin": "projects/robust_wbc/tasks/force_track/__init__.py",
+      "sha256": "6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1"
+    },
+    {
+      "path": "tasks/force_track/control.py",
+      "origin": "projects/robust_wbc/tasks/force_track/control.py",
+      "sha256": "0558b60cf53d17f41bc7bd3eb91f1b6c21fc33a3827196b8fda34bd3dc68776a"
+    },
+    {
+      "path": "tasks/force_track/obs.py",
+      "origin": "projects/robust_wbc/tasks/force_track/obs.py",
+      "sha256": "9d871286c34919c88aa7fd16e73fdf033b30dbe20da6174b186760589165f1e1"
+    },
+    {
+      "path": "tasks/force_track/arm_ik.py",
+      "origin": "projects/robust_wbc/tasks/force_track/arm_ik.py",
+      "sha256": "fdae44cf28fa8e3d4f2bccf61ce2a755a858a4c6b3e016ca3fc99cba885510ed"
+    },
+    {
+      "path": "tasks/force_track/whole_body_ik_pm.py",
+      "origin": "projects/robust_wbc/tasks/force_track/whole_body_ik_pm.py",
+      "sha256": "04e8aaf9babb6ff173d74dee017a7384e0d3a341b8227389986d540e6cf2c651"
+    },
+    {
+      "path": "tasks/force_track/rewards.py",
+      "origin": "projects/robust_wbc/tasks/force_track/rewards.py",
+      "sha256": "75c7b5ef58ecb437a0e2cbeb1dfc0e91516706ca5c695ee3a3e009576382ce56"
+    },
+    {
+      "path": "tasks/terrain_track/context.py",
+      "origin": "projects/robust_wbc/tasks/terrain_track/context.py",
+      "sha256": "fa428973c186ae17f9470a5286470389b7f3088a07bf328dcdc15f1c11cf28e7"
+    },
+    {
+      "path": "tasks/terrain_track/__init__.py",
+      "origin": "projects/robust_wbc/tasks/terrain_track/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/terrain_track/control.py",
+      "origin": "projects/robust_wbc/tasks/terrain_track/control.py",
+      "sha256": "7cf6573c0af13e85735705d301249c22db02cac7cd9638b118f1228882559517"
+    },
+    {
+      "path": "tasks/terrain_track/obs.py",
+      "origin": "projects/robust_wbc/tasks/terrain_track/obs.py",
+      "sha256": "55fdac3d082257a1c5a87fa543ce91abe88bb2626769855820fccbc889fc481f"
+    },
+    {
+      "path": "tasks/terrain_track/rewards.py",
+      "origin": "projects/robust_wbc/tasks/terrain_track/rewards.py",
+      "sha256": "2ce1ff53c523582cc74006b7f54d13d50b39be5fbc037e85d943e10fe74a64b0"
+    },
+    {
+      "path": "tasks/terrain_mimic/context.py",
+      "origin": "projects/robust_wbc/tasks/terrain_mimic/context.py",
+      "sha256": "6d57a17a88ec93dff7d7ecf38166d40436b7df894fb86964ef00e6a1b8a09d1d"
+    },
+    {
+      "path": "tasks/terrain_mimic/__init__.py",
+      "origin": "projects/robust_wbc/tasks/terrain_mimic/__init__.py",
+      "sha256": "9a6e509d67962cdd80c8adde822aa5eee3c956abf23a0c2c79fb528e6dfd5b4a"
+    },
+    {
+      "path": "tasks/terrain_mimic/control.py",
+      "origin": "projects/robust_wbc/tasks/terrain_mimic/control.py",
+      "sha256": "07746ab97bf7309f808c78f447d3b6a857bc27d5dfa2d7b37b550f6ad6365afd"
+    },
+    {
+      "path": "tasks/terrain_mimic/obs.py",
+      "origin": "projects/robust_wbc/tasks/terrain_mimic/obs.py",
+      "sha256": "525b8b35287b5b3ee3528fb94bf50e55ff5b84ebb3c24e2d9552e8cdece46995"
+    },
+    {
+      "path": "tasks/terrain_mimic/whole_body_ik_terrain.py",
+      "origin": "projects/robust_wbc/tasks/terrain_mimic/whole_body_ik_terrain.py",
+      "sha256": "6dc776ca68c23a03cbcce116041d88e863da3a3e079cecd318139f5cc94c7a8c"
+    },
+    {
+      "path": "tasks/terrain_mimic/rewards.py",
+      "origin": "projects/robust_wbc/tasks/terrain_mimic/rewards.py",
+      "sha256": "806e4eb96ab790dd04c79517baecb0a1984bc9bdc5158f990ff52c5792ca374c"
+    },
+    {
+      "path": "tasks/terrain_force/__init__.py",
+      "origin": "projects/robust_wbc/tasks/terrain_force/__init__.py",
+      "sha256": "1b63c59bce7f01b73984475bc47efc6a9d1d3acdeea186095d1177b6d716edaa"
+    },
+    {
+      "path": "tasks/terrain_force/control.py",
+      "origin": "projects/robust_wbc/tasks/terrain_force/control.py",
+      "sha256": "bccf6a878cc61f97b43673e6903f634f2ddb71da004b8553e2e630f5469f14c2"
+    },
+    {
+      "path": "tasks/terrain_force/metrics.py",
+      "origin": "projects/robust_wbc/tasks/terrain_force/metrics.py",
+      "sha256": "ea5e3573eb284d5d07ab46ce8c26d09fbc7a3bff2a002355e484499a48af3c4a"
+    },
+    {
+      "path": "tasks/terrain_force/obs.py",
+      "origin": "projects/robust_wbc/tasks/terrain_force/obs.py",
+      "sha256": "6c7c5192fae87de01452588622c9255a3b55ebbda8004938b2eb5b8425c1d355"
+    },
+    {
+      "path": "tasks/terrain_force/test_control.py",
+      "origin": "projects/robust_wbc/tasks/terrain_force/test_control.py",
+      "sha256": "7e07e1e54dcd3a980965912d1b1fc416ef1770dd61f485fd7df2b6b4001ccc1d"
+    },
+    {
+      "path": "tasks/force_comp/context.py",
+      "origin": "projects/robust_wbc/tasks/force_comp/context.py",
+      "sha256": "007916da8b891f72da05daffcd95c9d6f96e82b68d168602b54ecb16862cb95e"
+    },
+    {
+      "path": "tasks/force_comp/__init__.py",
+      "origin": "projects/robust_wbc/tasks/force_comp/__init__.py",
+      "sha256": "6c6ec57de9f82ef42d82760f144a4571cb16b3cd6de33aaa7aa9fd65e8ab1fa1"
+    },
+    {
+      "path": "tasks/force_comp/control.py",
+      "origin": "projects/robust_wbc/tasks/force_comp/control.py",
+      "sha256": "39f55e64cb13ec2ddad5e5a1e98c11ecf0a4d49f21bc7fb4d3585c8ab09bfc1c"
+    },
+    {
+      "path": "experiments/force_cntrl/mlp_bm_force_latent_track.py",
+      "origin": "projects/robust_wbc/experiments/force_cntrl/mlp_bm_force_latent_track.py",
+      "sha256": "e7ee410dd9afcbe90cbdc8d4b0f165884757bd3bfb92f774220d60a04c8e6a8a"
+    },
+    {
+      "path": "experiments/force_cntrl/mlp_bm_force_priv_teacher.py",
+      "origin": "projects/robust_wbc/experiments/force_cntrl/mlp_bm_force_priv_teacher.py",
+      "sha256": "2fdc3094eb34bf24052efe01e2fadae0b3930e8cd5b914bc263907993e2f5d0a"
+    },
+    {
+      "path": "experiments/force_cntrl/mlp_bm_force_xprivgoal_direct_stockgains.py",
+      "origin": "projects/robust_wbc/experiments/force_cntrl/mlp_bm_force_xprivgoal_direct_stockgains.py",
+      "sha256": "76b6e4c844e40c3367a9ecfaaf6d20b2b67612b0732e65488d6caefb954f640e"
+    },
+    {
+      "path": "experiments/force_cntrl/mlp_bm_wrench_xprivgoal_direct_stockgains.py",
+      "origin": "projects/robust_wbc/experiments/force_cntrl/mlp_bm_wrench_xprivgoal_direct_stockgains.py",
+      "sha256": "a9e8865565e0d1075180b24a2fe815d48581b71c81a691c179a44e492bca7158"
+    },
+    {
+      "path": "experiments/force_comp/mlp_bm_forcecomp_richobs_stockgains.py",
+      "origin": "projects/robust_wbc/experiments/force_comp/mlp_bm_forcecomp_richobs_stockgains.py",
+      "sha256": "81b594757dd6fa95e4fbad0b80d7ef2440c54b39499db6befca337ca9c2553d0"
+    },
+    {
+      "path": "experiments/force_comp/mlp_bm_wrenchcomp_richobs_stockgains.py",
+      "origin": "projects/robust_wbc/experiments/force_comp/mlp_bm_wrenchcomp_richobs_stockgains.py",
+      "sha256": "7c1d6bb91d8fb53e17ae13f415bed32019224b56e19fa6fc5b5110acecc4eb7b"
+    },
+    {
+      "path": "experiments/force_dual/flow_dual_wrench_terrain_rma_richobs_stockgains_unifp.py",
+      "origin": "projects/robust_wbc/experiments/force_dual/flow_dual_wrench_terrain_rma_richobs_stockgains_unifp.py",
+      "sha256": "43493261cecdcb5709656130c122c8f81d827cedca60dc726366317e26390560"
+    },
+    {
+      "path": "experiments/mimic/mlp_bm_global_track_gait_richobs_stockgains.py",
+      "origin": "projects/robust_wbc/experiments/mimic/mlp_bm_global_track_gait_richobs_stockgains.py",
+      "sha256": "651766351013d2f0b1af108e7807eebeccc719f9995141423746c04e3c95821d"
+    },
+    {
+      "path": "experiments/mimic/mlp_bm_l2c2_global_track.py",
+      "origin": "projects/robust_wbc/experiments/mimic/mlp_bm_l2c2_global_track.py",
+      "sha256": "121a8bfd1ed451013efe4a63612b6ebc5a2bb347d21215c9d8bd7b264cb9b1d8"
+    },
+    {
+      "path": "experiments/mimic/mlp_bm_l2c2_global_track_feetacc.py",
+      "origin": "projects/robust_wbc/experiments/mimic/mlp_bm_l2c2_global_track_feetacc.py",
+      "sha256": "373f3395fafe0f426d04f80e84407e97503a95e675088bb1ab0513bc41ba7d61"
+    },
+    {
+      "path": "experiments/mimic/mlp_bm_l2c2_global_track_gait.py",
+      "origin": "projects/robust_wbc/experiments/mimic/mlp_bm_l2c2_global_track_gait.py",
+      "sha256": "428a241f6f07d2d00b211b1f56f48325dba46af90b044fde2b83d71bf603392f"
+    },
+    {
+      "path": "experiments/mimic/mlp_bm_l2c2_global_track_gait_richobs.py",
+      "origin": "projects/robust_wbc/experiments/mimic/mlp_bm_l2c2_global_track_gait_richobs.py",
+      "sha256": "1a41750d005cd456a0c321cb8325eb89b6e9b62655d2e53447dcedffb9dd848c"
+    },
+    {
+      "path": "experiments/terrain_mimic/mlp_bm_force_terrain_xprivgoal_2head_stockgains.py",
+      "origin": "projects/robust_wbc/experiments/terrain_mimic/mlp_bm_force_terrain_xprivgoal_2head_stockgains.py",
+      "sha256": "f6a5b164734e582aae14555de9689780a9d8462aa2d3805945fcef6019fb43ff"
+    },
+    {
+      "path": "experiments/terrain_mimic/mlp_bm_terrain_global_track_rma_2head.py",
+      "origin": "projects/robust_wbc/experiments/terrain_mimic/mlp_bm_terrain_global_track_rma_2head.py",
+      "sha256": "bddd9acf1a7b56f170fd2f2b96c012f65699e8df4e3b9658aea32f1a6230d0f1"
+    },
+    {
+      "path": "experiments/terrain_mimic/mlp_bm_terrain_global_track_rma_2head_richobs.py",
+      "origin": "projects/robust_wbc/experiments/terrain_mimic/mlp_bm_terrain_global_track_rma_2head_richobs.py",
+      "sha256": "296433a29bfa2c318abc5274305cd99dd9d8914e97d78bf0ddccd81060c5e99b"
+    },
+    {
+      "path": "experiments/terrain_mimic/mlp_bm_wrench_terrain_xprivgoal_2head_stockgains.py",
+      "origin": "projects/robust_wbc/experiments/terrain_mimic/mlp_bm_wrench_terrain_xprivgoal_2head_stockgains.py",
+      "sha256": "105ef6ce2acfeabf0409ad8e69e15b6a4ca462cfe1899dda71d9ee235c55fdae"
+    },
+    {
+      "path": "experiments/terrain_mimic/mlp_bm_wrenchcomp_terrain_rma_2head_richobs_stockgains.py",
+      "origin": "projects/robust_wbc/experiments/terrain_mimic/mlp_bm_wrenchcomp_terrain_rma_2head_richobs_stockgains.py",
+      "sha256": "18770dd52b648b2edb3f8c7fa8fbfa1e8e3a89ec1760a35ce8a64c3335a0204a"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/train_slurm.py",
+      "origin": "ProtoMotions/protomotions/train_slurm.py",
+      "sha256": "55eb7b9e82045a83c308fa53aa4ac7cc619ca885df99dbd0018d9f11bf292396"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/__init__.py",
+      "origin": "ProtoMotions/protomotions/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/train_agent.py",
+      "origin": "ProtoMotions/protomotions/train_agent.py",
+      "sha256": "bb880d8031619dc3794c4cc440136c19588c46c81b44a0afa5e18dc6ff53137a"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/inference_agent.py",
+      "origin": "ProtoMotions/protomotions/inference_agent.py",
+      "sha256": "88592adb8fcdbb8a49890e6755c8e2014817db7bb71e702ab87194ab79080b53"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/robot_configs/g1_dex3.py",
+      "origin": "ProtoMotions/protomotions/robot_configs/g1_dex3.py",
+      "sha256": "92e909f84badfc78c81a0448408cecc2e51ab3eb306c8c3a5d4182fd8611c9a4"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/robot_configs/smplx.py",
+      "origin": "ProtoMotions/protomotions/robot_configs/smplx.py",
+      "sha256": "994963c05ccb09379b706930f2eb45549ddef3b6de1e7c6d497660c654e18496"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/robot_configs/g1.py",
+      "origin": "ProtoMotions/protomotions/robot_configs/g1.py",
+      "sha256": "defd4f47de2af4d98f9bcf317186f3b272de110041a7376dd406866b3483dbbe"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/robot_configs/factory.py",
+      "origin": "ProtoMotions/protomotions/robot_configs/factory.py",
+      "sha256": "cfa3c60b17696e2721aecfbf14dcda6728e53e8c3288216e4e0fcc0677355139"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/robot_configs/base.py",
+      "origin": "ProtoMotions/protomotions/robot_configs/base.py",
+      "sha256": "924d390342d64eb40e045c0d4211f18752dabc99d96ab8ba42591a1c33ffe063"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/robot_configs/rigv1.py",
+      "origin": "ProtoMotions/protomotions/robot_configs/rigv1.py",
+      "sha256": "d9e1f729e69f352c68b71aa915c923ddd30cb7d1d0e18637e87d8bb85a6c7c64"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/robot_configs/soma23.py",
+      "origin": "ProtoMotions/protomotions/robot_configs/soma23.py",
+      "sha256": "5758bd51833328ab2390fa380f47c70c343449b60691fc2b982dd394b08fecb7"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/robot_configs/smpl.py",
+      "origin": "ProtoMotions/protomotions/robot_configs/smpl.py",
+      "sha256": "5386cf7d72dcf60d4d00d647d9238fd4c0c3e63fb0d397783306688bfca8850b"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/robot_configs/amp.py",
+      "origin": "ProtoMotions/protomotions/robot_configs/amp.py",
+      "sha256": "f5bb373434fe52760f86b0dfaeb7ced4418247aface8f26028afa2b4117b678c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/robot_configs/h1_2.py",
+      "origin": "ProtoMotions/protomotions/robot_configs/h1_2.py",
+      "sha256": "f49ca08e2bc39c69a6fde9c072a13667d260ea7d20d281998ae47b6d6bc2de59"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/__init__.py",
+      "origin": "ProtoMotions/protomotions/agents/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/mimic/__init__.py",
+      "origin": "ProtoMotions/protomotions/agents/mimic/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/mimic/agent_add.py",
+      "origin": "ProtoMotions/protomotions/agents/mimic/agent_add.py",
+      "sha256": "3bb230a2bb2f7858479c670d05372d20468c53b9cc87024272a1c9a167f41ec7"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/evaluators/mimic_evaluator.py",
+      "origin": "ProtoMotions/protomotions/agents/evaluators/mimic_evaluator.py",
+      "sha256": "26e36f2fd5610e48bec6fd450b543acbdb67936dd88ef56b4d6736c818d621f1"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/evaluators/__init__.py",
+      "origin": "ProtoMotions/protomotions/agents/evaluators/__init__.py",
+      "sha256": "6ed1863656d21d659d1f214557607e679d4f545ec0dbbf3437ca0024b3564273"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/evaluators/metrics.py",
+      "origin": "ProtoMotions/protomotions/agents/evaluators/metrics.py",
+      "sha256": "20aa06ddd3dc2e9f45bdb38ce84f80907fba385da6b0296fff898e20f05d3806"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/evaluators/aggregate_metrics.py",
+      "origin": "ProtoMotions/protomotions/agents/evaluators/aggregate_metrics.py",
+      "sha256": "a2d77641fe4f91ee34772adb707f3e436cf667b14b07bef9cc4865f780f19cd8"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/evaluators/sonic_metrics_evaluator.py",
+      "origin": "ProtoMotions/protomotions/agents/evaluators/sonic_metrics_evaluator.py",
+      "sha256": "343bd4df5fd5547c3d5e42c5c69f91ae1e419b40396b6563c03f1d4debd381c6"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/evaluators/smoothness_calculator.py",
+      "origin": "ProtoMotions/protomotions/agents/evaluators/smoothness_calculator.py",
+      "sha256": "e5c2a24631fbe79f7df3635cdd6e49edfa31f838bf73f54377520106af45c048"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/evaluators/config.py",
+      "origin": "ProtoMotions/protomotions/agents/evaluators/config.py",
+      "sha256": "fad96313bc535f14faa5bf5a63fddb233283c86a12b2e14883c2184f96c188d9"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/evaluators/base_evaluator.py",
+      "origin": "ProtoMotions/protomotions/agents/evaluators/base_evaluator.py",
+      "sha256": "5e233b129cad7415f0bc897d917189cfc9de42d54eb80213370847f78504c441"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/evaluators/length_normalized_evaluator.py",
+      "origin": "ProtoMotions/protomotions/agents/evaluators/length_normalized_evaluator.py",
+      "sha256": "a6a6c6cf85df7ab14029d9fc306fae046c2a7e7e484167884a8ad0b669159137"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/common/__init__.py",
+      "origin": "ProtoMotions/protomotions/agents/common/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/common/transformer.py",
+      "origin": "ProtoMotions/protomotions/agents/common/transformer.py",
+      "sha256": "0c858d177a83eb50ab5c5d4779f88a9774af8de4d8ce74e9a5b8a8d1f95471df"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/common/mlp.py",
+      "origin": "ProtoMotions/protomotions/agents/common/mlp.py",
+      "sha256": "993f5f1ab3cb5a7af9ef6d6c26201f79b8c9169c30aedb525f12632108acd7f7"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/common/common.py",
+      "origin": "ProtoMotions/protomotions/agents/common/common.py",
+      "sha256": "f81804d8a59fd201e4ab8c1b41b8bbcb73e781988d9fd2af3d19ab8ec8fda10d"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/common/config.py",
+      "origin": "ProtoMotions/protomotions/agents/common/config.py",
+      "sha256": "471026b9d0e18ee254d6523029aeb779556e229709d6439570ca7f4a810ea361"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/masked_mimic/__init__.py",
+      "origin": "ProtoMotions/protomotions/agents/masked_mimic/__init__.py",
+      "sha256": "864a7e67639ee6061668fdbc719f83617ca579b5173f8305063ab072fd2f1ce8"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/masked_mimic/utils.py",
+      "origin": "ProtoMotions/protomotions/agents/masked_mimic/utils.py",
+      "sha256": "13581f457e29803bdd56275243ea27d4849060be30fb6fab9df7efb9a9c3f744"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/masked_mimic/config.py",
+      "origin": "ProtoMotions/protomotions/agents/masked_mimic/config.py",
+      "sha256": "bc1fabafd7c972cb335f481d7f95cc8118d6daead24f47af12fbe2cc7253f9a8"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/masked_mimic/agent.py",
+      "origin": "ProtoMotions/protomotions/agents/masked_mimic/agent.py",
+      "sha256": "eea90edd69ae11f0bacca946b38a0caed733a5feee7bf4c20e818802e5f744b9"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/masked_mimic/model.py",
+      "origin": "ProtoMotions/protomotions/agents/masked_mimic/model.py",
+      "sha256": "7c51e28af8dd576d44e1b375c2e99fe7a243bcb316af676f240ae685924aac8f"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/ase/__init__.py",
+      "origin": "ProtoMotions/protomotions/agents/ase/__init__.py",
+      "sha256": "05ce18c8e4541d603bfd9decff69b6e5f966acc8d156c2ea38467da1e2dbe563"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/ase/config.py",
+      "origin": "ProtoMotions/protomotions/agents/ase/config.py",
+      "sha256": "99f7e0174933e717de0c355fae178da798da29787ae5685a374b23d093aa711b"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/ase/agent.py",
+      "origin": "ProtoMotions/protomotions/agents/ase/agent.py",
+      "sha256": "2fe56cc0d5c958c59ead280afe7fb834d63c83dcf59adbbb45102a56cc933e1c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/ase/model.py",
+      "origin": "ProtoMotions/protomotions/agents/ase/model.py",
+      "sha256": "d630f21052348ebbcdc73f688d66fe6b74db3ec12b6222c2d9c16e2a16df7794"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/utils/metering.py",
+      "origin": "ProtoMotions/protomotions/agents/utils/metering.py",
+      "sha256": "7145bf02968779cd984df2141da56dc8ca70c049a1907cb2c8d6231a303e3b51"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/utils/data.py",
+      "origin": "ProtoMotions/protomotions/agents/utils/data.py",
+      "sha256": "864c96c2795423f0b4b6d2ab5eb676ea4178a3f86c520dfa331f0df350bf26a5"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/utils/__init__.py",
+      "origin": "ProtoMotions/protomotions/agents/utils/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/utils/training.py",
+      "origin": "ProtoMotions/protomotions/agents/utils/training.py",
+      "sha256": "6091a9861fad1e2b18dd5fd17fd17ef3daf4da6667cf82ce4036c2ee0dd4ddea"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/utils/step_tracker.py",
+      "origin": "ProtoMotions/protomotions/agents/utils/step_tracker.py",
+      "sha256": "5929ff69de2c3075d000f73487908d79519567ea79eda9e78a0c0b9bed674bad"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/utils/normalization.py",
+      "origin": "ProtoMotions/protomotions/agents/utils/normalization.py",
+      "sha256": "07f3537dbb4e6d072f826cbb2f9e8fabba7d0e5bd07bb683fb66be4a4d3f2249"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/utils/replay_buffer.py",
+      "origin": "ProtoMotions/protomotions/agents/utils/replay_buffer.py",
+      "sha256": "28385a678e62b57f582b39d26b7f8c5f7e318314a352964fe77cb4ac9463f22b"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/amp/__init__.py",
+      "origin": "ProtoMotions/protomotions/agents/amp/__init__.py",
+      "sha256": "168955408673644919a987e5947591841d3087527dd9165d24971a65dab347e9"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/amp/config.py",
+      "origin": "ProtoMotions/protomotions/agents/amp/config.py",
+      "sha256": "ff1de5410cbdb4d0b47782c03e2756825d556799d06438e3280ff30bd290e554"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/amp/agent.py",
+      "origin": "ProtoMotions/protomotions/agents/amp/agent.py",
+      "sha256": "375ce236bbf8d3233909b7ffaf93272f99c3301449d40d6b8f04c0881cbd3e3e"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/amp/model.py",
+      "origin": "ProtoMotions/protomotions/agents/amp/model.py",
+      "sha256": "580b6d1b76aba79183e8b4cfff540ba99bc1d906b0576bd9ce3623b5a46966c1"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/ppo/__init__.py",
+      "origin": "ProtoMotions/protomotions/agents/ppo/__init__.py",
+      "sha256": "8fe23ae5f8f44844f79489a8a51e3b831eec8e20723c3948774745ea75f48d5f"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/ppo/utils.py",
+      "origin": "ProtoMotions/protomotions/agents/ppo/utils.py",
+      "sha256": "56ecdbdb0738e17e5b6d06a182f4dc7da998d8a9a2f22672b93ccf0c93cda6d3"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/ppo/config.py",
+      "origin": "ProtoMotions/protomotions/agents/ppo/config.py",
+      "sha256": "7ecf041857b32f0e256b49fd6be41da459f61763d019205cb7c7df93ea2d5c42"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/ppo/agent.py",
+      "origin": "ProtoMotions/protomotions/agents/ppo/agent.py",
+      "sha256": "a4b62b75af9e74bd6d62dcb6e2adbafef6787197d40c577214bec3565f2c33a3"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/ppo/model.py",
+      "origin": "ProtoMotions/protomotions/agents/ppo/model.py",
+      "sha256": "788759901ff45fee423896b2d0e562116c19b91ea05dfed1beb63835101c513b"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/base_agent/__init__.py",
+      "origin": "ProtoMotions/protomotions/agents/base_agent/__init__.py",
+      "sha256": "f9c2f100f90f9f2e7ebe26e2fcdef4d34f2de7f53de4ff3fd6b6bc010871902f"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/base_agent/config.py",
+      "origin": "ProtoMotions/protomotions/agents/base_agent/config.py",
+      "sha256": "c6299c7cae5653f7a5765ef5b7a34f310eb754dba1b5be041788f4095068a7f9"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/base_agent/agent.py",
+      "origin": "ProtoMotions/protomotions/agents/base_agent/agent.py",
+      "sha256": "49f455cf1c4d04537d424f6d84b06de2d8fb43b54cd4d33a2bbeb9c21b7ba7d7"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/base_agent/model.py",
+      "origin": "ProtoMotions/protomotions/agents/base_agent/model.py",
+      "sha256": "f1737192ef7cfea8f55530d8292fe43e70eec6a9f61622a71ef96ba68e1610d6"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/callbacks/__init__.py",
+      "origin": "ProtoMotions/protomotions/agents/callbacks/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/agents/callbacks/slurm_autoresume_srun.py",
+      "origin": "ProtoMotions/protomotions/agents/callbacks/slurm_autoresume_srun.py",
+      "sha256": "c41da55eb3a18f5a7e976d4e94d4b3e8ad92a6732fa85c6f9235a388dc5bdd93"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/torch_utils.py",
+      "origin": "ProtoMotions/protomotions/utils/torch_utils.py",
+      "sha256": "0ab881430030ce7bfbfa20537423a58e02b0dd5ad704e5226edff24913044f67"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/config_builder.py",
+      "origin": "ProtoMotions/protomotions/utils/config_builder.py",
+      "sha256": "54bf66460e209b95425cb44e80a101b737631c3b25a5ac2ff0b7d5dc65139b9b"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/__init__.py",
+      "origin": "ProtoMotions/protomotions/utils/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/hydra_replacement.py",
+      "origin": "ProtoMotions/protomotions/utils/hydra_replacement.py",
+      "sha256": "abc90bf0060e0976a4aa992bb2f2782f002b51b50d388fa2e061bbe3728961c8"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/legacy_pickle_compat.py",
+      "origin": "ProtoMotions/protomotions/utils/legacy_pickle_compat.py",
+      "sha256": "5c5d3bca7518d0013a52fd340f59ed3fdb065980a58c654ef8a90483f80f8374"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/fabric_config.py",
+      "origin": "ProtoMotions/protomotions/utils/fabric_config.py",
+      "sha256": "b3e42e0ef5f12ed49a622eb8f6f37eb2aaa13319ef276c1af0cfc96b8e08bbc2"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/rotations.py",
+      "origin": "ProtoMotions/protomotions/utils/rotations.py",
+      "sha256": "bde5d77d80434ee8924ea565e3160e79ee4ee276c900828ee9f7db221a2079a6"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/export_utils.py",
+      "origin": "ProtoMotions/protomotions/utils/export_utils.py",
+      "sha256": "bc865abecc721aa23d7df6e038d50349504c24475c7b3cc2ffd62fbebe097fa2"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/simulator_imports.py",
+      "origin": "ProtoMotions/protomotions/utils/simulator_imports.py",
+      "sha256": "33ef8e74456986fb1f468ded2d3d33af4f6882c98e62d0d350e0997937a2e5bb"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/inference_utils.py",
+      "origin": "ProtoMotions/protomotions/utils/inference_utils.py",
+      "sha256": "df4bb7c41419a8de872ccc52f9b3eb0a34b80df38ce78836f6f5dcf4e44130c1"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/config_utils.py",
+      "origin": "ProtoMotions/protomotions/utils/config_utils.py",
+      "sha256": "a72a840c78df10c51e1ccb4e9f40fb060a3f0bf6f3b16a5f5fa53d74018563db"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/mesh_utils.py",
+      "origin": "ProtoMotions/protomotions/utils/mesh_utils.py",
+      "sha256": "a2368590a466730bcc7d224f8ecb0e3a43eb898b85077e0441b96894a64b3225"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/usd_articulation.py",
+      "origin": "ProtoMotions/protomotions/utils/usd_articulation.py",
+      "sha256": "3e08a685f405c12adec7cbb7b136bead542aa585f81711688e958d061fd9072f"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/wandb_utils.py",
+      "origin": "ProtoMotions/protomotions/utils/wandb_utils.py",
+      "sha256": "c911a72a110bf2dd331393d06d81acfc37b30bfce627ca13c884aece5bc34c27"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/component_builder.py",
+      "origin": "ProtoMotions/protomotions/utils/component_builder.py",
+      "sha256": "ab84cec6d928ebf4cef9e4fa8f362bf124df7a75de1a8f363e0b291408d7015c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/utils/motion_interpolation_utils.py",
+      "origin": "ProtoMotions/protomotions/utils/motion_interpolation_utils.py",
+      "sha256": "9e0d62e0c352f52beb23243a617b0c9baf9d322fb1034f06530f152596298b68"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/components/__init__.py",
+      "origin": "ProtoMotions/protomotions/components/__init__.py",
+      "sha256": "f70d807a7bfdbbc89cc1322c62990bad396318f13ccaef9face7e7b211c08e42"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/components/scene_lib.py",
+      "origin": "ProtoMotions/protomotions/components/scene_lib.py",
+      "sha256": "571c41467d9d1aac908f5627da960ba80f4e3f5fcf802fdfcb3337032b782f30"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/components/motion_lib.py",
+      "origin": "ProtoMotions/protomotions/components/motion_lib.py",
+      "sha256": "117778a0e05f86e04bfe8d044765d796cefea5fcb1d4f6f194f7398f4a89aa02"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/components/pose_lib.py",
+      "origin": "ProtoMotions/protomotions/components/pose_lib.py",
+      "sha256": "1a1221457d147d366aecd034325dd5471fad270cfc1007c2abf73c5e1ecbf22e"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/components/terrains/__init__.py",
+      "origin": "ProtoMotions/protomotions/components/terrains/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/components/terrains/subterrain.py",
+      "origin": "ProtoMotions/protomotions/components/terrains/subterrain.py",
+      "sha256": "5d58c4a54797c0f0f5cc7e33362db516348f999aaf3a00e998082d0fd57ddaf8"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/components/terrains/terrain.py",
+      "origin": "ProtoMotions/protomotions/components/terrains/terrain.py",
+      "sha256": "754eafbc5da11300a4c1e1ecc367aa178767f570d91a90703e387c73f81d0e9a"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/components/terrains/terrain_utils.py",
+      "origin": "ProtoMotions/protomotions/components/terrains/terrain_utils.py",
+      "sha256": "432be5285707e6d99757b50f4e7ec0e0e461c2b8ac8092875687a32f542ee745"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/components/terrains/shape_utils.py",
+      "origin": "ProtoMotions/protomotions/components/terrains/shape_utils.py",
+      "sha256": "9a1e0b4e46161be34231c2e0950848af7f67315599b1feed89be525bfaa033ea"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/components/terrains/subterrain_generator.py",
+      "origin": "ProtoMotions/protomotions/components/terrains/subterrain_generator.py",
+      "sha256": "ab1207fa6502d7c5f2847ca4328ead557cd5140a76db5c3b269ce8084b78362e"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/components/terrains/config.py",
+      "origin": "ProtoMotions/protomotions/components/terrains/config.py",
+      "sha256": "3ee6e91d0a9f3016222459ef53f93f6c1df53f15f64ebe9dcf279a06ae7bfc2b"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/components/terrains/curriculum.py",
+      "origin": "ProtoMotions/protomotions/components/terrains/curriculum.py",
+      "sha256": "93b40d8f437562598b6baaadd45393369639f0185f43714046cfb9d643cd0032"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/factory.py",
+      "origin": "ProtoMotions/protomotions/simulator/factory.py",
+      "sha256": "6ed2b390f62696e4a16cbc9ae325aa66d0bceb5036e811e364d290f4c152ea54"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/isaacgym/__init__.py",
+      "origin": "ProtoMotions/protomotions/simulator/isaacgym/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/isaacgym/simulator.py",
+      "origin": "ProtoMotions/protomotions/simulator/isaacgym/simulator.py",
+      "sha256": "bb7dd362c07a6df90015125ef143ab6393a68206015b65b03d3f87638b58a09f"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/isaacgym/config.py",
+      "origin": "ProtoMotions/protomotions/simulator/isaacgym/config.py",
+      "sha256": "39322f4155ee5c37f8d59cf6a0e39b7b8fbe74651e92a21c963a093e17474af4"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/newton/__init__.py",
+      "origin": "ProtoMotions/protomotions/simulator/newton/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/newton/simulator.py",
+      "origin": "ProtoMotions/protomotions/simulator/newton/simulator.py",
+      "sha256": "982852daf4e548cd7654876c6f547d4b854de16a7ab47b32f7a8b1a04881af4f"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/newton/config.py",
+      "origin": "ProtoMotions/protomotions/simulator/newton/config.py",
+      "sha256": "834467214c83b2c9ead58c5485898132a9b5a40588d394af99041c97df23117b"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/base_simulator/__init__.py",
+      "origin": "ProtoMotions/protomotions/simulator/base_simulator/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/base_simulator/utils.py",
+      "origin": "ProtoMotions/protomotions/simulator/base_simulator/utils.py",
+      "sha256": "f9e3f8b573879a24bcb17808a3b16ae1be39b183195cb0eeb8a0dff3e0cabe70"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/base_simulator/simulator_state.py",
+      "origin": "ProtoMotions/protomotions/simulator/base_simulator/simulator_state.py",
+      "sha256": "d72560d91d5a0dd607b067bd3983d5012d58eaf30bf7393de8b8ca71a09a3106"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/base_simulator/simulator.py",
+      "origin": "ProtoMotions/protomotions/simulator/base_simulator/simulator.py",
+      "sha256": "7407bb16a0b077d543d2f8bb39555b87ebd6d8e61c40284b84a6f369a28d057a"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/base_simulator/config.py",
+      "origin": "ProtoMotions/protomotions/simulator/base_simulator/config.py",
+      "sha256": "280d6cf8a0a1f079d62a018eaabc5e9ebe587d7a3beb55f3cbac33a83edf79f8"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/base_simulator/record.py",
+      "origin": "ProtoMotions/protomotions/simulator/base_simulator/record.py",
+      "sha256": "c98bdc36615757ad831d4a5d73c72c8a02be70c920a63f20f55164913fe67a4a"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/mujoco/simulator.py",
+      "origin": "ProtoMotions/protomotions/simulator/mujoco/simulator.py",
+      "sha256": "86591ee9289529e7602c15dbc3daf7a586844be09b22368bf2fba8280cc241f0"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/mujoco/config.py",
+      "origin": "ProtoMotions/protomotions/simulator/mujoco/config.py",
+      "sha256": "346ba5a9cbbba759b359d1db71f538349b1813a49c1cc174a5ee7aeec87838f3"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/isaaclab/__init__.py",
+      "origin": "ProtoMotions/protomotions/simulator/isaaclab/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/isaaclab/simulator.py",
+      "origin": "ProtoMotions/protomotions/simulator/isaaclab/simulator.py",
+      "sha256": "60883d9ebd7232dae7107fedb16cf24ddfc423b26841c2250ff84815bcf8b28c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/isaaclab/config.py",
+      "origin": "ProtoMotions/protomotions/simulator/isaaclab/config.py",
+      "sha256": "a6c5658ebb0f7bba413ab42e3696c5e2887052faa00af096fa9db10133867436"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/isaaclab/utils/scene.py",
+      "origin": "ProtoMotions/protomotions/simulator/isaaclab/utils/scene.py",
+      "sha256": "976c7ba4caca43d58a3cfb0ef3d85046c62f9e899c083c4e3dfbd15e6701e2aa"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/isaaclab/utils/__init__.py",
+      "origin": "ProtoMotions/protomotions/simulator/isaaclab/utils/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/isaaclab/utils/perspective_viewer.py",
+      "origin": "ProtoMotions/protomotions/simulator/isaaclab/utils/perspective_viewer.py",
+      "sha256": "a01086dae325cc647a2f7c7c07dd73bc8db237dda855de22592291cca0390540"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/isaaclab/utils/usd_utils.py",
+      "origin": "ProtoMotions/protomotions/simulator/isaaclab/utils/usd_utils.py",
+      "sha256": "d13b179581f2bc44687ad96bbc515475d661d276a1255c5d25610368307f70f9"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/genesis/__init__.py",
+      "origin": "ProtoMotions/protomotions/simulator/genesis/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/genesis/simulator.py",
+      "origin": "ProtoMotions/protomotions/simulator/genesis/simulator.py",
+      "sha256": "0e882856833ce6196311d6320405193151a77e2eabf328dd5a5f0de145d10bac"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/simulator/genesis/config.py",
+      "origin": "ProtoMotions/protomotions/simulator/genesis/config.py",
+      "sha256": "a385321811e08fdbf9ea7659a826de241d4f56cf8e1ce06b9d39658eca52af0f"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/component_manager.py",
+      "origin": "ProtoMotions/protomotions/envs/component_manager.py",
+      "sha256": "2df6f447485b58bda6d3d835b881e1a50222dacf9b26de41a3452c9c2f65919e"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/context_paths.py",
+      "origin": "ProtoMotions/protomotions/envs/context_paths.py",
+      "sha256": "2543b262c46f5dd714524def96c54f427fb54de55546554fb2273aafbe94ff26"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/component_factories.py",
+      "origin": "ProtoMotions/protomotions/envs/component_factories.py",
+      "sha256": "d4d67f87b65422185b12c21ce1f8830ccfc0819965f4e897c9004074a5d4ea6d"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/context_views.py",
+      "origin": "ProtoMotions/protomotions/envs/context_views.py",
+      "sha256": "54e7853c15a266390ded099216baee948fc7d26dd0f3854cd941d2e0cae6b05d"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/mdp_component.py",
+      "origin": "ProtoMotions/protomotions/envs/mdp_component.py",
+      "sha256": "cd07e69292b52627f349a3ca579fcfa59534f16ea8df234d5f6eaef55af37a01"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/motion_manager/__init__.py",
+      "origin": "ProtoMotions/protomotions/envs/motion_manager/__init__.py",
+      "sha256": "f56428d28f2aa2ba39e027b485f2e55f0022e1a155a07a0b87ef272f7209473c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/motion_manager/mimic_motion_manager.py",
+      "origin": "ProtoMotions/protomotions/envs/motion_manager/mimic_motion_manager.py",
+      "sha256": "21de4c8f430a2e43b6a90a600f32c361ea5a3996df53995eb2948e052687decf"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/motion_manager/config.py",
+      "origin": "ProtoMotions/protomotions/envs/motion_manager/config.py",
+      "sha256": "3545478f42c7722b85266a152fa5128fbd5fcae317ce9f7b1586b5d2a5a54ff3"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/motion_manager/motion_manager.py",
+      "origin": "ProtoMotions/protomotions/envs/motion_manager/motion_manager.py",
+      "sha256": "07a0420c11b465db1a4b9e12a3769a0c5755bd8cfda3ff69359794650f290822"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/action/action_functions.py",
+      "origin": "ProtoMotions/protomotions/envs/action/action_functions.py",
+      "sha256": "6f99bb30ca45f90b7d78b251c3932d5bc17d666fc95bb5a9bdbf4e65110b81c0"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/action/__init__.py",
+      "origin": "ProtoMotions/protomotions/envs/action/__init__.py",
+      "sha256": "f3a7ce280ecd15fb6fef113ef8530692ca196475c3b953d081a06f40b7b9110c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/utils/scene.py",
+      "origin": "ProtoMotions/protomotions/envs/utils/scene.py",
+      "sha256": "647216cd7e5a2ca258db49930af21c44262eeb34a1cb8b20259b2b9d874443e7"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/utils/__init__.py",
+      "origin": "ProtoMotions/protomotions/envs/utils/__init__.py",
+      "sha256": "1989c801650f4882c71de7dcc1bb956ac4238cedf0bd260429f0194464c9aa32"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/utils/path_generator.py",
+      "origin": "ProtoMotions/protomotions/envs/utils/path_generator.py",
+      "sha256": "b669cb7a810da7611b114da14f0961aab49570e4de33d95bc21ca83e051a377b"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/rewards/__init__.py",
+      "origin": "ProtoMotions/protomotions/envs/rewards/__init__.py",
+      "sha256": "7e3889c4be9ec20dc6ff5794f54782bae8d79058a24754ffef34779dd9d6c6c7"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/rewards/task.py",
+      "origin": "ProtoMotions/protomotions/envs/rewards/task.py",
+      "sha256": "4683308f3d90ef8cb02fcbbcc3a144a99660bedefc5308d3fa86c6cb7ea6d60d"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/rewards/base.py",
+      "origin": "ProtoMotions/protomotions/envs/rewards/base.py",
+      "sha256": "f25643a2cdcffffceb899ff3941b37ac8e961e71801f0008f934cf37b4da47ed"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/rewards/tracking.py",
+      "origin": "ProtoMotions/protomotions/envs/rewards/tracking.py",
+      "sha256": "26c17d6377e760a40e8d65f533a9c5a815c973a84818457ff099c35e8ea72254"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/rewards/regularization.py",
+      "origin": "ProtoMotions/protomotions/envs/rewards/regularization.py",
+      "sha256": "828031e9eb68316a10b81b949d70f5d85cfce78378bcb900ef0dbf49105b1d27"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/terminations/__init__.py",
+      "origin": "ProtoMotions/protomotions/envs/terminations/__init__.py",
+      "sha256": "d4991c6cb6f1fdf8f49a53ddda21ff539d54be25694577ee658eb8f2cd5b4cdc"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/terminations/task.py",
+      "origin": "ProtoMotions/protomotions/envs/terminations/task.py",
+      "sha256": "c247b7bdef91a63fae9ad7d5d20d61647cb4341762bd0a2486a6eb0efcb57b3f"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/terminations/base.py",
+      "origin": "ProtoMotions/protomotions/envs/terminations/base.py",
+      "sha256": "a1ddbeff19d78ed649bb6ebba4f84849b379ba37b2e280f36c63606edd98982e"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/terminations/tracking.py",
+      "origin": "ProtoMotions/protomotions/envs/terminations/tracking.py",
+      "sha256": "9e1694c171f17af8bde07f089418e6ce6d29b026c438d5c333e2d671dcab41bf"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/terminations/sonic_tracking.py",
+      "origin": "ProtoMotions/protomotions/envs/terminations/sonic_tracking.py",
+      "sha256": "45687ef009876e05f4b110305f7078690c0ce29dab1b93c8d2be7e2e1175d2c3"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/control/__init__.py",
+      "origin": "ProtoMotions/protomotions/envs/control/__init__.py",
+      "sha256": "941bdff0487b08a07a02d7fd0f98d7ecec991fe052fbdeb3d6aca3ba1a8798d6"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/control/manager.py",
+      "origin": "ProtoMotions/protomotions/envs/control/manager.py",
+      "sha256": "4e12e5522c68dc032da397fa3d2f859b00122875c93a326033c17284933e6075"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/control/masked_mimic_control.py",
+      "origin": "ProtoMotions/protomotions/envs/control/masked_mimic_control.py",
+      "sha256": "d2ad19bde1ea557330ce68459539f4fdf353eaa10abad753d8c844db210bbcf0"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/control/base.py",
+      "origin": "ProtoMotions/protomotions/envs/control/base.py",
+      "sha256": "5e9fbfe2ec3992bd80c1a27f41fcd1357f7502640063da920c5878f23872274d"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/control/steering_control.py",
+      "origin": "ProtoMotions/protomotions/envs/control/steering_control.py",
+      "sha256": "a53a299dba9fc920f67f9fa8afcb1a6753dedc480c568720639505671d2862f5"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/control/mimic_control.py",
+      "origin": "ProtoMotions/protomotions/envs/control/mimic_control.py",
+      "sha256": "ddb43cdf7065f73ba9cf8493c0adb4d0f8ec0303637cd6acf1e2ee09830a5ea7"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/control/path_follower_control.py",
+      "origin": "ProtoMotions/protomotions/envs/control/path_follower_control.py",
+      "sha256": "6a5f70557d6e3c545e30914e323ef9747d0f41724b8f20470a40702aefefbdec"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/control/external_kinematic_control.py",
+      "origin": "ProtoMotions/protomotions/envs/control/external_kinematic_control.py",
+      "sha256": "cd4e1e4173dbcd097429d01f3835b2953840efba7495e0ecb2e9c5c7a446cb81"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/control/kinematic_replay_control.py",
+      "origin": "ProtoMotions/protomotions/envs/control/kinematic_replay_control.py",
+      "sha256": "84b017a052825228cb4e718a851a880570e12d60272c17942a2dc730197e2846"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/obs/prior.py",
+      "origin": "ProtoMotions/protomotions/envs/obs/prior.py",
+      "sha256": "b43806735eb45ace624474611e27a0820bd3d7ea64d9e66fa34e5c068fd75b0f"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/obs/__init__.py",
+      "origin": "ProtoMotions/protomotions/envs/obs/__init__.py",
+      "sha256": "02df84e27757953eca81d8ed47532c02e5607b3d623af33864c77828b2505df0"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/obs/scene_obs.py",
+      "origin": "ProtoMotions/protomotions/envs/obs/scene_obs.py",
+      "sha256": "9b21b5a77ef4a0cde58065fb1ccbdf9eb83d5395195c668023ba333c22579230"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/obs/utils.py",
+      "origin": "ProtoMotions/protomotions/envs/obs/utils.py",
+      "sha256": "de36cd0092ad9c943755673ace0fa8de2cbf16e9eb6cb4ac35b0efbda5bca9eb"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/obs/target_poses.py",
+      "origin": "ProtoMotions/protomotions/envs/obs/target_poses.py",
+      "sha256": "da78431893a26b92d3498e41bea24bd6e2e57ec02721038a95494d2752960c66"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/obs/path.py",
+      "origin": "ProtoMotions/protomotions/envs/obs/path.py",
+      "sha256": "3b89c251e8b39a9c2175d34e7685ca30f123e8dd4e3aa1e7c91280536c110bc0"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/obs/observation_noise.py",
+      "origin": "ProtoMotions/protomotions/envs/obs/observation_noise.py",
+      "sha256": "fe4d33cbc7fa31c5b6ccd80d73ddd9b0cd2366261eae3ab6f36bc485034b9bab"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/obs/state_history_buffer.py",
+      "origin": "ProtoMotions/protomotions/envs/obs/state_history_buffer.py",
+      "sha256": "2e28c1c2767fd323c11b8560d3dc75dcaf3896e2eeef224afa78e2b6662945cc"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/obs/humanoid_historical.py",
+      "origin": "ProtoMotions/protomotions/envs/obs/humanoid_historical.py",
+      "sha256": "f45cca34e809beaa8d86bf6046d40d7b1e14d686ca1fc53ad289394dbc3cbf6b"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/obs/masked_mimic.py",
+      "origin": "ProtoMotions/protomotions/envs/obs/masked_mimic.py",
+      "sha256": "7866901e873c73bb70d6b83fb86445352a0de4dbb3b0c69de8265f5632c201f9"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/obs/humanoid.py",
+      "origin": "ProtoMotions/protomotions/envs/obs/humanoid.py",
+      "sha256": "7311855d08d153fb54466f686cbd83c21ee1a898a9e5630563bb1d703c321a1d"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/obs/terrain_obs.py",
+      "origin": "ProtoMotions/protomotions/envs/obs/terrain_obs.py",
+      "sha256": "0836d8926358c71c65f3df5cf98b3ec294ff1a88e8d6d6cf67bab401da50485c"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/obs/steering.py",
+      "origin": "ProtoMotions/protomotions/envs/obs/steering.py",
+      "sha256": "d01706b17cc8c7624233734d9721771dc557078fa4cbbef47deac45ebc4b5407"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/base_env/__init__.py",
+      "origin": "ProtoMotions/protomotions/envs/base_env/__init__.py",
+      "sha256": "9e970927367ee12bed7b222b35f31b3621561f14068a095f8c418926d59f0877"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/base_env/utils.py",
+      "origin": "ProtoMotions/protomotions/envs/base_env/utils.py",
+      "sha256": "52785bc37a4d92b52cc4bd3741111312e9387ce91a6ad19c740d6deaf1194cb3"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/base_env/config.py",
+      "origin": "ProtoMotions/protomotions/envs/base_env/config.py",
+      "sha256": "1e9e5cb40d4ce799153e669e993bd85036efd8fd4466bad3f0af63d1f42809dc"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/envs/base_env/env.py",
+      "origin": "ProtoMotions/protomotions/envs/base_env/env.py",
+      "sha256": "8f7e2dae56d8e0f6e0d4d34853fd9c0dc7725e98370bd5fa49c9858a174adc91"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/tests/test_newton_contact_body_labels.py",
+      "origin": "ProtoMotions/protomotions/tests/test_newton_contact_body_labels.py",
+      "sha256": "4c78f0c71eefa688147c442afc59f240c75df9d7138cf88b6180370eb491bf48"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/tests/__init__.py",
+      "origin": "ProtoMotions/protomotions/tests/__init__.py",
+      "sha256": "fb5f14b26f8a3c789fd4b025f76e5a4ea1c66d87dbe545606a7253c21667e846"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/tests/test_newton_simulator_fk.py",
+      "origin": "ProtoMotions/protomotions/tests/test_newton_simulator_fk.py",
+      "sha256": "b138eddfd9b36656de93aae5f2dec44e4997d62b34deb90ce042f949fbc16fba"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/tests/test_isaacgym_friction_mode.py",
+      "origin": "ProtoMotions/protomotions/tests/test_isaacgym_friction_mode.py",
+      "sha256": "57b80c63b22b1e96c2d8704a57d70007d5bc368bdb949cbfbcc517a8f07034d0"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/tests/test_object_asset_domain_randomization.py",
+      "origin": "ProtoMotions/protomotions/tests/test_object_asset_domain_randomization.py",
+      "sha256": "1c1ff3be9d4bf4af171b562c7cad791d50e2d08a334e879a2889a4cf2733533d"
+    },
+    {
+      "path": "vendor/ProtoMotions/protomotions/tests/test_scene_object_options.py",
+      "origin": "ProtoMotions/protomotions/tests/test_scene_object_options.py",
+      "sha256": "90a03e078fb62bb27d446f9c0c4ae8d16fb6c240179c83db0d834e603c590c9c"
+    },
+    {
+      "path": "vendor/ProtoMotions/setup.py",
+      "origin": "ProtoMotions/setup.py",
+      "sha256": "c66718f5f92ab74bd545f92f8d98038a1c16fa8fb8f9907d038315b066208451"
+    },
+    {
+      "path": "vendor/ProtoMotions/LICENSE.md",
+      "origin": "ProtoMotions/LICENSE.md",
+      "sha256": "59899c6091b540582ed617e8eeaac4919dc985ccfc35459ee9752b699be5205b"
+    },
+    {
+      "path": "vendor/ProtoMotions/requirements_isaaclab.txt",
+      "origin": "ProtoMotions/requirements_isaaclab.txt",
+      "sha256": "30306e3e29a4c246362ccfd86ce1bf2dcf1c2e117be208c58904ea9473a6b218"
+    },
+    {
+      "path": "vendor/ProtoMotions/requirements_mujoco.txt",
+      "origin": "ProtoMotions/requirements_mujoco.txt",
+      "sha256": "416059873a7dea8bda80d60840ff8803082a7de9b5fcb1aeacc567bf797e45da"
+    },
+    {
+      "path": "LICENSE",
+      "origin": "ProtoMotions/LICENSE.md",
+      "sha256": "59899c6091b540582ed617e8eeaac4919dc985ccfc35459ee9752b699be5205b"
+    },
+    {
+      "path": "tools/export_tracker_onnx.py",
+      "origin": "projects/sim2sim/export_tracker_onnx.py",
+      "sha256": "a0eb046afa0ade64e5516ab9374346ad4d43898677af9db04bd3926efd2b8d21"
+    },
+    {
+      "path": "benchmarks/__init__.py",
+      "origin": "projects/baselines/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "benchmarks/eval/paper_figures.py",
+      "origin": "projects/baselines/eval/paper_figures.py",
+      "sha256": "cefacfc9e4e61597d28377a9f5bb3fb0a054ba4a81de2dda44f33cd179fc5f8d"
+    },
+    {
+      "path": "benchmarks/eval/__init__.py",
+      "origin": "projects/baselines/eval/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "benchmarks/eval/subsample_motions.py",
+      "origin": "projects/baselines/eval/subsample_motions.py",
+      "sha256": "e75411ba614e032917596f4370364b079b03ef216beaf4cde081a2f46196d7b4"
+    },
+    {
+      "path": "benchmarks/eval/run_baseline.py",
+      "origin": "projects/baselines/eval/run_baseline.py",
+      "sha256": "e35976c14dd25475b75e83280eeb68747016b8b48210cbe9b42354c3464c0d6d"
+    },
+    {
+      "path": "benchmarks/eval/station_keeping.py",
+      "origin": "projects/baselines/eval/station_keeping.py",
+      "sha256": "49a89764a8ab79165425176fc4b1551541f038b60df5c3d65d9f9dce90771e26"
+    },
+    {
+      "path": "benchmarks/eval/global_metrics.py",
+      "origin": "projects/baselines/eval/global_metrics.py",
+      "sha256": "ce723de1565829c53e00be16c5bfba8155d779d035ac8648f67913f9c59eeed2"
+    },
+    {
+      "path": "benchmarks/eval/build_benchmark_tables.py",
+      "origin": "projects/baselines/eval/build_benchmark_tables.py",
+      "sha256": "96e141056a622ef914806a8ce7078e0d2ec3b1dc2b61abfae89b23e20990faa0"
+    },
+    {
+      "path": "benchmarks/eval/terrain_grade_tables.py",
+      "origin": "projects/baselines/eval/terrain_grade_tables.py",
+      "sha256": "2ed44f147b946eaf992613b8279c29b77e7c5adcde87360f16ba07fb53dcdc6f"
+    },
+    {
+      "path": "benchmarks/eval/convert_lafan1_g1_to_proto.py",
+      "origin": "projects/baselines/eval/convert_lafan1_g1_to_proto.py",
+      "sha256": "425a0074201ab651829c88a671d0f1e56d7a485ecab7411981f43ed9ffbcbd9e"
+    },
+    {
+      "path": "benchmarks/eval/plot_benchmark_tables.py",
+      "origin": "projects/baselines/eval/plot_benchmark_tables.py",
+      "sha256": "484ebac745145c4170a46344e5e4b4a3d18cd17e89edeae48b9d8f6e4ed6b403"
+    },
+    {
+      "path": "benchmarks/eval/force_metrics.py",
+      "origin": "projects/baselines/eval/force_metrics.py",
+      "sha256": "a4aaa61c28d25234901a8dbfa918ac3c4f0facb4274b1c78306fa6431ad27b2a"
+    },
+    {
+      "path": "benchmarks/eval/drift_criteria.py",
+      "origin": "projects/baselines/eval/drift_criteria.py",
+      "sha256": "55142a60982562d6774b0554a171b3f2a55fd1131954299bee71799a9a1501a7"
+    },
+    {
+      "path": "benchmarks/eval/run_force_ablation.py",
+      "origin": "projects/baselines/eval/run_force_ablation.py",
+      "sha256": "3f9029f90c5308d0960594a628a1306a96273421daf44e08ef97cbded9ec638a"
+    },
+    {
+      "path": "benchmarks/eval/clip_profile.py",
+      "origin": "projects/baselines/eval/clip_profile.py",
+      "sha256": "3e7a9364375668d8507f90ce27751851e9c7ed9170a4b92c955ecb6cc3d16c09"
+    },
+    {
+      "path": "benchmarks/eval/force_flat_eval.py",
+      "origin": "projects/baselines/eval/force_flat_eval.py",
+      "sha256": "f09c92440689c3400640adb62ab9faef972c3a152e6249fc2686869783e4d10b"
+    },
+    {
+      "path": "benchmarks/eval/recompute_subset.py",
+      "origin": "projects/baselines/eval/recompute_subset.py",
+      "sha256": "4a1184aab5d56fbfb53948cfb8f9d0fd0c2432f1681616476a9af8b8e1a5f06e"
+    },
+    {
+      "path": "benchmarks/eval/terrain_eval.py",
+      "origin": "projects/baselines/eval/terrain_eval.py",
+      "sha256": "ed8f4e64c24cbf14b653667f1a1204a2b9b5799a81f3a7ac0b86245ae4616527"
+    },
+    {
+      "path": "benchmarks/eval/plot_torque_tables.py",
+      "origin": "projects/baselines/eval/plot_torque_tables.py",
+      "sha256": "56b0e0b6b1b0478a97afc918eef372e3a05ee82948d5632819908e72bfb50884"
+    },
+    {
+      "path": "benchmarks/adapters/heft_actuators.py",
+      "origin": "projects/baselines/adapters/heft_actuators.py",
+      "sha256": "53e9926528f5d0fdb329e2e6f3d5c4f032df9591579419264f7716d6e382fd77"
+    },
+    {
+      "path": "benchmarks/adapters/twist2_contract.py",
+      "origin": "projects/baselines/adapters/twist2_contract.py",
+      "sha256": "85c52d8638546422ba1782544f20d217b9c4a64a5e614b90e9fb0294ace31db8"
+    },
+    {
+      "path": "benchmarks/adapters/sonic_contract.py",
+      "origin": "projects/baselines/adapters/sonic_contract.py",
+      "sha256": "4b91ccb477fbc77684c165b6996d9548c9b2112537376a0a915a92599431b9ae"
+    },
+    {
+      "path": "benchmarks/adapters/__init__.py",
+      "origin": "projects/baselines/adapters/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "benchmarks/adapters/base.py",
+      "origin": "projects/baselines/adapters/base.py",
+      "sha256": "17c9ef2b2851a5652ac946987aae55746e98ce4ec2cdd403f8822162f1f9bb40"
+    },
+    {
+      "path": "benchmarks/adapters/any2track_contract.py",
+      "origin": "projects/baselines/adapters/any2track_contract.py",
+      "sha256": "734c7ee526953f9a8bda4b41623db9dc9a452f035b3eb2b358f939fefd9c9b1c"
+    },
+    {
+      "path": "benchmarks/adapters/sonic_onnx.py",
+      "origin": "projects/baselines/adapters/sonic_onnx.py",
+      "sha256": "2a888e78720345ec578c21eeb697f71db0e1dfbcb2de42055e8d4d07fa67ec2c"
+    },
+    {
+      "path": "benchmarks/adapters/twist2_onnx.py",
+      "origin": "projects/baselines/adapters/twist2_onnx.py",
+      "sha256": "bef4d1017c7cd7c59b2345270a79612e5259947e3d3997b24b051e81717d8cb8"
+    },
+    {
+      "path": "benchmarks/adapters/sonic_actuators.py",
+      "origin": "projects/baselines/adapters/sonic_actuators.py",
+      "sha256": "0fd6b507f9eec2e48e34991e2db0cf24e14ccb9333cc798c6f9b55a337d3b0c8"
+    },
+    {
+      "path": "benchmarks/adapters/heft_onnx.py",
+      "origin": "projects/baselines/adapters/heft_onnx.py",
+      "sha256": "834c64f8dcdbf989d046b3348b40d691705e058779516ca1807b70097451b635"
+    },
+    {
+      "path": "benchmarks/adapters/heft_contract.py",
+      "origin": "projects/baselines/adapters/heft_contract.py",
+      "sha256": "e9d9d2681dc2cb80e0b702933daec8fef58b8325d99f9b36a046345267e97077"
+    },
+    {
+      "path": "benchmarks/adapters/twist2_actuators.py",
+      "origin": "projects/baselines/adapters/twist2_actuators.py",
+      "sha256": "b906c3f90d21fe7e8825f19881fdc032ba2fda28952d58fb80f3441c6802a9dc"
+    },
+    {
+      "path": "benchmarks/adapters/sonic_torch.py",
+      "origin": "projects/baselines/adapters/sonic_torch.py",
+      "sha256": "72cceaa1b8baaab2edfbc99808dbe78fb5cd2cc1df1dbaabde99dd44ab46ec7f"
+    },
+    {
+      "path": "benchmarks/adapters/any2track_actuators.py",
+      "origin": "projects/baselines/adapters/any2track_actuators.py",
+      "sha256": "0fd222b292a7f3eb1a0c9b0160f5451363ee7e8275845698f725f12501a308d3"
+    },
+    {
+      "path": "benchmarks/adapters/any2track_onnx.py",
+      "origin": "projects/baselines/adapters/any2track_onnx.py",
+      "sha256": "453207c62c88bdc91d41c478217059594b5d30bdba461f6f9d1955ce64e911ae"
+    },
+    {
+      "path": "assets/robots/g1/mjcf/g1_holo_compat.xml",
+      "origin": "assets/projects/robust_wbc/pm/mjcf/g1_holo_compat.xml",
+      "sha256": "f9a455ff0b2822b3d3f68e55b02cd7e21c601a84cf3173237b7bfaf494492846"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/torso_constraint_R_rod_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/torso_constraint_R_rod_link.stl",
+      "sha256": "cb83fd38a9f06c99e3f301c70f12d94ae770a8f0cf9501f83580a27f908990b4"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_hip_roll_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_hip_roll_link.stl",
+      "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_shoulder_yaw_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_shoulder_yaw_link.stl",
+      "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/torso_constraint_L_rod_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/torso_constraint_L_rod_link.stl",
+      "sha256": "c10de1effa7ea797ac268006aa2a739036c7e1f326b2012d711ee2c20c5a6e96"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_hand_index_1_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_hand_index_1_link.stl",
+      "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_wrist_roll_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_wrist_roll_link.stl",
+      "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_ankle_roll_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_ankle_roll_link.stl",
+      "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_hand_index_0_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_hand_index_0_link.stl",
+      "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_hip_pitch_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_hip_pitch_link.stl",
+      "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_ankle_pitch_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_ankle_pitch_link.stl",
+      "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_knee_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_knee_link.stl",
+      "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/waist_yaw_link_rev_1_0.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/waist_yaw_link_rev_1_0.stl",
+      "sha256": "ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/torso_constraint_R_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/torso_constraint_R_link.stl",
+      "sha256": "54ded433a3a0c76027365856fdbd55215643de88846f7d436598a4071e682725"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_hand_middle_1_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_hand_middle_1_link.stl",
+      "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_wrist_roll_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_wrist_roll_link.stl",
+      "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_hand_palm_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_hand_palm_link.stl",
+      "sha256": "23a486b75bd78a9bf03cec25d84d87f97f3dae038cf21a743b6d469b337e4004"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_rubber_hand.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_rubber_hand.stl",
+      "sha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_hand_index_0_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_hand_index_0_link.stl",
+      "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_hand_middle_0_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_hand_middle_0_link.stl",
+      "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_hand_middle_1_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_hand_middle_1_link.stl",
+      "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_wrist_yaw_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_wrist_yaw_link.stl",
+      "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/README.md",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/README.md",
+      "sha256": "6d52a3798bc8ce9b10b6317e6a1cbafcac4aa3cfefdd5eaad638a9c5e690ebb0"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_hand_thumb_2_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_hand_thumb_2_link.stl",
+      "sha256": "3d8dbe5085acfc213d21aa8b0782e89cd79084e9678f3a85fc7b04a86b029db5"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_wrist_pitch_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_wrist_pitch_link.stl",
+      "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/torso_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/torso_link.stl",
+      "sha256": "e96d023f0368a4e3450b86ca5d4f10227d8141156a373e7da8cb3c93266523e0"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/torso_constraint_L_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/torso_constraint_L_link.stl",
+      "sha256": "82be7f93e85b3d303a1d1e1847e2c916939bd61c424ed1ebd28691ec33909dd1"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_shoulder_roll_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_shoulder_roll_link.stl",
+      "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_hip_yaw_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_hip_yaw_link.stl",
+      "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/logo_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/logo_link.stl",
+      "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_hip_yaw_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_hip_yaw_link.stl",
+      "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_elbow_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_elbow_link.stl",
+      "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/waist_constraint_L.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/waist_constraint_L.stl",
+      "sha256": "8ebafdcb4de6871113f0ca2c356618d6e46b1d50f6c0bf9e37f47b9d8e100d99"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_hip_roll_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_hip_roll_link.stl",
+      "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_ankle_roll_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_ankle_roll_link.stl",
+      "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_shoulder_pitch_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_shoulder_pitch_link.stl",
+      "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/LICENSE",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/LICENSE",
+      "sha256": "61bfd0013f0bd1c32d49112610d3cca0ed592df3575cda79ffb198e751c91dfd"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_wrist_roll_rubber_hand.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_wrist_roll_rubber_hand.stl",
+      "sha256": "e81030abd023bd9e4a308ef376d814a2c12d684d8a7670c335bbd5cd7809c909"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_hand_index_1_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_hand_index_1_link.stl",
+      "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/waist_yaw_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/waist_yaw_link.stl",
+      "sha256": "2883f20e03f09b669b5b4ce10677ee6b5191c0934b584d7cbaef2d0662856ffb"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_wrist_roll_rubber_hand.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_wrist_roll_rubber_hand.stl",
+      "sha256": "0729aff1ac4356f9314de13a46906267642e58bc47f0d8a7f17f6590a6242ccf"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/head_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/head_link.stl",
+      "sha256": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_wrist_yaw_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_wrist_yaw_link.stl",
+      "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/waist_roll_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/waist_roll_link.stl",
+      "sha256": "34f0aa73f41131230be4d25876c944fdf6c24d62553f199ff8b980c15e8913df"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_hand_thumb_0_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_hand_thumb_0_link.stl",
+      "sha256": "a90c721661c0622685488a3c74d1e122c7da89242d3a1daef75edb83422d05e0"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/pelvis_contour_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/pelvis_contour_link.stl",
+      "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_shoulder_roll_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_shoulder_roll_link.stl",
+      "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_shoulder_yaw_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_shoulder_yaw_link.stl",
+      "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_wrist_pitch_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_wrist_pitch_link.stl",
+      "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_hand_thumb_2_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_hand_thumb_2_link.stl",
+      "sha256": "3f1bfb37668e8f61801c8d25f171fa1949e08666be86c67acad7e0079937cc45"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/waist_constraint_R.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/waist_constraint_R.stl",
+      "sha256": "791902a291ffbd35ab97383b7b44ea5d975de7c80eef838797c970790b382ca9"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_knee_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_knee_link.stl",
+      "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_hand_thumb_0_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_hand_thumb_0_link.stl",
+      "sha256": "544298d0ea1088f5b276a10cc6a6a9e533efdd91594955fdc956c46211d07f83"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_hand_thumb_1_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_hand_thumb_1_link.stl",
+      "sha256": "0a9a820da8dd10f298778b714f1364216e8a5976f4fd3a05689ea26327d44bf6"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_hand_middle_0_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_hand_middle_0_link.stl",
+      "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_hand_thumb_1_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_hand_thumb_1_link.stl",
+      "sha256": "445c54a45bc13ce36001556f66bc0f49c83cb40321205ae4d676bb2874325684"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/pelvis.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/pelvis.stl",
+      "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/waist_roll_link_rev_1_0.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/waist_roll_link_rev_1_0.stl",
+      "sha256": "b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_ankle_pitch_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_ankle_pitch_link.stl",
+      "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/waist_support_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/waist_support_link.stl",
+      "sha256": "1fae9e1bb609848a1667d32eed8d6083ae443538a306843056a2a660f1b2926a"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/torso_link_rev_1_0.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/torso_link_rev_1_0.stl",
+      "sha256": "11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_shoulder_pitch_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_shoulder_pitch_link.stl",
+      "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/left_rubber_hand.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/left_rubber_hand.stl",
+      "sha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_hip_pitch_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_hip_pitch_link.stl",
+      "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_elbow_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_elbow_link.stl",
+      "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab"
+    },
+    {
+      "path": "assets/robots/g1/mesh/G1/right_hand_palm_link.stl",
+      "origin": "assets/projects/robust_wbc/pm/mesh/G1/right_hand_palm_link.stl",
+      "sha256": "86c0b231cc44477d64a6493e5a427ba16617a00738112dd187c652675b086fb9"
+    },
+    {
+      "path": "assets/robots/g1/usd/g1_holo_compat/.asset_hash",
+      "origin": "assets/projects/robust_wbc/pm/usd/g1_holo_compat/.asset_hash",
+      "sha256": "c6588fb3c0d882db1949afad699dc7cbbe746d3a3b43f1b020ef52ce67fb583b"
+    },
+    {
+      "path": "assets/robots/g1/usd/g1_holo_compat/g1_holo_compat.usda",
+      "origin": "assets/projects/robust_wbc/pm/usd/g1_holo_compat/g1_holo_compat.usda",
+      "sha256": "db3670aee5591a4f6534dfb879b6c9e6a9d277cc3f7248685e5ea0dcd20912c8"
+    },
+    {
+      "path": "assets/robots/g1/usd/g1_holo_compat/configuration/g1_holo_compat_physics.usd",
+      "origin": "assets/projects/robust_wbc/pm/usd/g1_holo_compat/configuration/g1_holo_compat_physics.usd",
+      "sha256": "92b465cf0750f01f818e396a49399a6c0d6a481000a0ccbd3ed9dda6abe7fa16"
+    },
+    {
+      "path": "assets/robots/g1/usd/g1_holo_compat/configuration/g1_holo_compat_sensor.usd",
+      "origin": "assets/projects/robust_wbc/pm/usd/g1_holo_compat/configuration/g1_holo_compat_sensor.usd",
+      "sha256": "4c440817512375f03722b770a3049643a449bbc50cf5e03b4e90eadbdf806c39"
+    },
+    {
+      "path": "assets/robots/g1/usd/g1_holo_compat/configuration/g1_holo_compat_robot.usd",
+      "origin": "assets/projects/robust_wbc/pm/usd/g1_holo_compat/configuration/g1_holo_compat_robot.usd",
+      "sha256": "7d05683bf7528c487abac31c2898d248a5fb0ec79f2db6b5071ee2770c50f1b3"
+    },
+    {
+      "path": "assets/robots/g1/usd/g1_holo_compat/configuration/g1_holo_compat_base.usd",
+      "origin": "assets/projects/robust_wbc/pm/usd/g1_holo_compat/configuration/g1_holo_compat_base.usd",
+      "sha256": "f70bfbc443999a25e47b604bf8443ba44a9afca3af1d72a20bd1712acfecec07"
+    }
+  ]
+}

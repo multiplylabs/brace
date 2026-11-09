@@ -1,0 +1,7 @@
+{
+  "gmr": {"repository": "https://github.com/YanjieZe/GMR.git", "commit": "bb1bbe40774794fceb2a7c579a3464a28e68c844", "directory": "GMR", "groups": ["pico"]},
+  "xr_service": {"repository": "https://github.com/XR-Robotics/XRoboToolkit-PC-Service.git", "commit": "85bac4dbc1fd5cef42c74a160d9c30aa3491f122", "directory": "XRoboToolkit-PC-Service", "groups": ["pico"]},
+  "unitree_sdk2": {"repository": "https://github.com/unitreerobotics/unitree_sdk2.git", "commit": "7b93d013598628379326279ec314f1717e5f36cf", "directory": "unitree_sdk2", "groups": ["unitree"]},
+  "unitree_sdk2_python": {"repository": "https://github.com/unitreerobotics/unitree_sdk2_python.git", "commit": "432dd0655d0c88c301d53762c932ce88ebc35563", "directory": "unitree_sdk2_python", "groups": ["unitree"]},
+  "mcc": {"repository": "https://github.com/real-stanford/minimalist_compliance_control.git", "commit": "2e8c81680a3b97a653d5749deaf5ce1616a9843e", "directory": "minimalist_compliance_control", "groups": ["mcc"]}
+}

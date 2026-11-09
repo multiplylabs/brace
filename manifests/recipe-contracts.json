@@ -1,0 +1,66 @@
+{
+  "description": "Complete recipe configs captured before simplifying recipe composition; kernels, context paths, rewards, observations, actions, robot, simulator, terrain, models, and optimizer settings are included. Only the checkout root is normalized.",
+  "stages": {
+    "exert": {
+      "training": {
+        "agent": "5a790c939e090741b026595e1b683814c81b71fbb44c60ddc6b7086f1d6957c3",
+        "env": "a6b61a6961288885d2ce172ac384540c445010b6b2138ecf4afdda41fbfc04a5",
+        "motion_lib": "1b0036a612178292219ab3eda1f92989e3b1057302e9f580f70bda72094ce8d2",
+        "robot": "24266a3e82fa3b282886ea83f9cb3dc97d4e48b77e00c442b6e5e8a87d7df90b",
+        "scene_lib": "7ccd987d33ed1b850da70f4d5c36eae278d46b8dd3214b100960429fdef093fa",
+        "simulator": "b408d7b72851961898ad5983b5d190296dee53925c45149ad064d4bb5ffdc18b",
+        "terrain": "f0bb80e9b1d0d2b830d49df1b1816e4371425379220e41eb322b78e22400f758"
+      },
+      "inference": {
+        "agent": "5a790c939e090741b026595e1b683814c81b71fbb44c60ddc6b7086f1d6957c3",
+        "env": "b1b39c1b056b8cea76047351f7fc257954a38985a248173aacddbd66ed62c055",
+        "motion_lib": "1b0036a612178292219ab3eda1f92989e3b1057302e9f580f70bda72094ce8d2",
+        "robot": "24266a3e82fa3b282886ea83f9cb3dc97d4e48b77e00c442b6e5e8a87d7df90b",
+        "scene_lib": "7ccd987d33ed1b850da70f4d5c36eae278d46b8dd3214b100960429fdef093fa",
+        "simulator": "911bf684412bab8f65904229e5df8942ce7f42c8dab2ed6c375e8bcc5af7de67",
+        "terrain": "5dc948c83042241cdae47652a4bf6e4e0c255a9a42328b8b910c179cf402c32d"
+      }
+    },
+    "comp": {
+      "training": {
+        "agent": "c9c5f34ef29f412c0c1622f21a2e927a19f2b2ab077f14b63126881e802a10d9",
+        "env": "7412e926efaa1874e69a3be053648e117ffb1bc2a1fe7b61bced87ee70edaff7",
+        "motion_lib": "1b0036a612178292219ab3eda1f92989e3b1057302e9f580f70bda72094ce8d2",
+        "robot": "24266a3e82fa3b282886ea83f9cb3dc97d4e48b77e00c442b6e5e8a87d7df90b",
+        "scene_lib": "7ccd987d33ed1b850da70f4d5c36eae278d46b8dd3214b100960429fdef093fa",
+        "simulator": "d065b2ccad011287f1f4836fa0bcf3c561ab14ceb84ff4868c8e0074e712030c",
+        "terrain": "f0bb80e9b1d0d2b830d49df1b1816e4371425379220e41eb322b78e22400f758"
+      },
+      "inference": {
+        "agent": "c9c5f34ef29f412c0c1622f21a2e927a19f2b2ab077f14b63126881e802a10d9",
+        "env": "ff954c5ca0c5ceaddad8357909bc7f9c7a3d1a7c3a00ce4f1ad076255cd42a2d",
+        "motion_lib": "1b0036a612178292219ab3eda1f92989e3b1057302e9f580f70bda72094ce8d2",
+        "robot": "24266a3e82fa3b282886ea83f9cb3dc97d4e48b77e00c442b6e5e8a87d7df90b",
+        "scene_lib": "7ccd987d33ed1b850da70f4d5c36eae278d46b8dd3214b100960429fdef093fa",
+        "simulator": "911bf684412bab8f65904229e5df8942ce7f42c8dab2ed6c375e8bcc5af7de67",
+        "terrain": "5dc948c83042241cdae47652a4bf6e4e0c255a9a42328b8b910c179cf402c32d"
+      }
+    },
+    "student": {
+      "training": {
+        "agent": "b4461217e411ae9b2e3338cd657edff3b48aae7491470fb18f833ef66fda653d",
+        "env": "9f02ba87e9adccfe1e5d8f06394ce77b1ae42e9b565ec97a2f9d81d2982cf355",
+        "motion_lib": "1b0036a612178292219ab3eda1f92989e3b1057302e9f580f70bda72094ce8d2",
+        "robot": "24266a3e82fa3b282886ea83f9cb3dc97d4e48b77e00c442b6e5e8a87d7df90b",
+        "scene_lib": "7ccd987d33ed1b850da70f4d5c36eae278d46b8dd3214b100960429fdef093fa",
+        "simulator": "b408d7b72851961898ad5983b5d190296dee53925c45149ad064d4bb5ffdc18b",
+        "terrain": "f0bb80e9b1d0d2b830d49df1b1816e4371425379220e41eb322b78e22400f758"
+      },
+      "inference": {
+        "agent": "b4461217e411ae9b2e3338cd657edff3b48aae7491470fb18f833ef66fda653d",
+        "env": "397e01ec87bc8a18086728a69fb349e161dc2e2da1ac7977bfd85da23706d993",
+        "motion_lib": "1b0036a612178292219ab3eda1f92989e3b1057302e9f580f70bda72094ce8d2",
+        "robot": "24266a3e82fa3b282886ea83f9cb3dc97d4e48b77e00c442b6e5e8a87d7df90b",
+        "scene_lib": "7ccd987d33ed1b850da70f4d5c36eae278d46b8dd3214b100960429fdef093fa",
+        "simulator": "911bf684412bab8f65904229e5df8942ce7f42c8dab2ed6c375e8bcc5af7de67",
+        "terrain": "5dc948c83042241cdae47652a4bf6e4e0c255a9a42328b8b910c179cf402c32d"
+      }
+    }
+  },
+  "reference": "Recorded recipe configuration fingerprints"
+}

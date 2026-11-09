@@ -1,0 +1,12 @@
+# Core versions used by the local Python 3.10 retargeting environment.
+# GMR and XR native sources are pinned separately in configs/deployment-dependencies.json.
+numpy==2.2.6
+scipy==1.15.3
+mujoco==3.10.0
+mink==1.2.0
+qpsolvers[daqp,proxqp]==4.12.0
+daqp==0.8.7
+proxsuite==0.7.3
+pyzmq==27.1.0
+loop-rate-limiters==1.2.0
+pybind11==3.0.3

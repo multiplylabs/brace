@@ -1,0 +1,45 @@
+{
+  "authenticated_requests": false,
+  "commits": [
+    {
+      "repository": "multiplylabs/ProtoMotions",
+      "commit": "93f47b61fb3084bf14c3bed9b3d35fb7dd44ac16",
+      "public_commit_verified": true
+    },
+    {
+      "repository": "HansZ8/RoboJuDo",
+      "commit": "ed7601fec766070bcd8de0b302b305a5aa73b06c",
+      "public_commit_verified": true
+    },
+    {
+      "repository": "Axellwppr/XRoboToolkit-PC-Service-Pybind",
+      "commit": "a7ae949849ef335f0fa7bbef1e741c5b35e2124e",
+      "public_commit_verified": true
+    },
+    {
+      "repository": "YanjieZe/GMR",
+      "commit": "bb1bbe40774794fceb2a7c579a3464a28e68c844",
+      "public_commit_verified": true
+    },
+    {
+      "repository": "XR-Robotics/XRoboToolkit-PC-Service",
+      "commit": "85bac4dbc1fd5cef42c74a160d9c30aa3491f122",
+      "public_commit_verified": true
+    },
+    {
+      "repository": "unitreerobotics/unitree_sdk2",
+      "commit": "7b93d013598628379326279ec314f1717e5f36cf",
+      "public_commit_verified": true
+    },
+    {
+      "repository": "unitreerobotics/unitree_sdk2_python",
+      "commit": "432dd0655d0c88c301d53762c932ce88ebc35563",
+      "public_commit_verified": true
+    },
+    {
+      "repository": "real-stanford/minimalist_compliance_control",
+      "commit": "2e8c81680a3b97a653d5749deaf5ce1616a9843e",
+      "public_commit_verified": true
+    }
+  ]
+}

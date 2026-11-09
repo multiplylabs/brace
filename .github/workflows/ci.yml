@@ -1,0 +1,63 @@
+name: Reproduction source checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      run_simulation:
+        description: Run model simulation checks
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -e '.[dev]'
+      - run: python -m pytest tests
+      - run: python -m brace_repro release-check --require-public-artifacts
+      - run: python tools/package_release.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: brace-source
+          path: release/brace-source.tar.gz
+  simulation:
+    if: github.event_name == 'workflow_dispatch' && inputs.run_simulation
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      MUJOCO_GL: osmesa
+      PYOPENGL_PLATFORM: osmesa
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install software rendering libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libosmesa6 libgl1 libegl1
+      - name: Fetch published testing artifacts
+        run: python tools/fetch_artifacts.py
+      - name: Install CPU simulation dependencies
+        run: |
+          python -m pip install 'torch==2.7.0' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -e '.[sim,export,deploy,dev]'
+          python -m pip install --no-deps -e vendor/ProtoMotions
+      - run: python -m pytest tests
+      - name: Run finite model and sim2sim checks
+        run: python tools/validate_pipeline.py --run actions-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Run recorded and loopback VR deployment checks
+        run: python tools/validate_deployment.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: simulation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: runs/
+          if-no-files-found: warn

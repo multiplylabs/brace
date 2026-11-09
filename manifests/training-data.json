@@ -1,0 +1,14 @@
+{
+  "distribution": "external",
+  "redistribution_rights_verified": false,
+  "required_for": "full training reproduction",
+  "instructions": "Supply the exact library locally only if you have the necessary dataset permissions. No original motion clips are distributed with this release.",
+  "files": [
+    {
+      "path": "data/motions/g1_bones_locomotion_lower_body_upper_locomanip.pt",
+      "bytes": 26654884837,
+      "sha256": "1b813fed491d9ae558abc5a862cb2dc3c39846d81ee8e2cf9f958e47974350a4",
+      "url": null
+    }
+  ]
+}

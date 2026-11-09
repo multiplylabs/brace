@@ -1,0 +1,54 @@
+{
+  "stage": "exert",
+  "strict_model_load": true,
+  "recipe_model_matches": true,
+  "action_contract_matches": true,
+  "training_recipe_matches_baseline": true,
+  "inference_recipe_matches_baseline": true,
+  "history_steps": 8,
+  "checkpoint_epoch": 8490,
+  "step_count": 4451205120,
+  "num_actions": 29,
+  "teacher_observation_contracts": {
+    "exert": {
+      "profile": "rich_obs",
+      "actor_keys": [
+        "noisy_reduced_coords_obs",
+        "noisy_mimic_reduced_coords_target_poses",
+        "historical_previous_processed_actions",
+        "noisy_historical_reduced_coords_obs",
+        "local_keypoint_target_poses"
+      ],
+      "extrinsics_keys": [
+        "terrain",
+        "priv_root_height",
+        "priv_slope_normal"
+      ],
+      "history_steps": {
+        "historical_previous_processed_actions": 8,
+        "noisy_historical_reduced_coords_obs": 8
+      },
+      "future_steps": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "normalized_trunk_dim": 1428
+    }
+  },
+  "full_wrench_contract": {
+    "exert": {
+      "enable_torque": true,
+      "hands": [
+        "left_rubber_hand",
+        "right_rubber_hand"
+      ],
+      "torque_ceiling_nm": 2.5
+    }
+  }
+}

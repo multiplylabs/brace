@@ -1,0 +1,27 @@
+{
+  "repo_id": "sudarshanharithas/BRACE",
+  "url": "https://huggingface.co/sudarshanharithas/BRACE",
+  "revision": "d375952b04adccd4b0a23907cae508bbce765486",
+  "private": false,
+  "gated": false,
+  "anonymous_files_verified": 27,
+  "paper": "2610.07052",
+  "checkpoint_state_preserved": true,
+  "safetensors_identical": true,
+  "paper_url": "https://huggingface.co/papers/2610.07052",
+  "paper_model_association_verified": true,
+  "artifact_manifest_url": "https://huggingface.co/sudarshanharithas/BRACE/resolve/d375952b04adccd4b0a23907cae508bbce765486/artifact_manifest.json",
+  "artifact_manifest_sha256": "0e6117132fafd39948aace731dfbbf042ef599b32046283768473ec33186d3b3",
+  "models": {
+    "student": "artifacts/student",
+    "exert_teacher": "artifacts/teachers/exert",
+    "comp_teacher": "artifacts/teachers/comp"
+  },
+  "github_repository": "https://github.com/multiplylabs/brace",
+  "procedural_smoke": {
+    "recorded_motion_data_used": false,
+    "path": "data/motions/smoke.pt",
+    "license": "Apache-2.0"
+  },
+  "source_archive_sha256": "d3af99a345aced8ecb1010e8484238d7f2a498a9975deae1a05b80e635460606"
+}

@@ -1,0 +1,28 @@
+This release incorporates the multiplylabs ProtoMotions fork at
+93f47b61fb3084bf14c3bed9b3d35fb7dd44ac16 and the BRACE task/experiment code.
+Existing SPDX copyright and Apache-2.0 notices are retained in source files.
+See LICENSE and vendor/ProtoMotions/LICENSE.md.
+
+The G1 MJCF, USD, and mesh assets were copied from the existing ProtoMotions
+asset bundle. The Unitree G1 asset notice is BSD-3-Clause and is retained at
+assets/robots/g1/mesh/G1/LICENSE. Preserve upstream provenance and applicable
+third-party terms when redistributing assets. Motion data and checkpoint artifacts are
+separate distributions; the code license does not establish rights to their
+underlying motion sources. Artifact distribution details are in docs/artifacts.md.
+
+Deployment sources incorporate RoboJuDo (HansZ8), snapshot
+ed7601fec766070bcd8de0b302b305a5aa73b06c, licensed CC-BY-4.0.
+See vendor/RoboJuDo/LICENSE. Its included unitree_cpp package retains CC-BY-4.0.
+Local torque feedback, initialization guards and BRACE release changes are
+recorded in manifests/deployment-source.json and vendor/RoboJuDo/BRACE_CHANGES.md.
+ProtoMotions utilities inside this snapshot retain their Apache-2.0 headers.
+
+The XRoboToolkit Python binding (XR Robotics), snapshot
+a7ae949849ef335f0fa7bbef1e741c5b35e2124e, is MIT licensed, with the local frame
+callback/device-filter changes included. See
+vendor/XRoboToolkit-PC-Service-Pybind/LICENSE and BRACE_CHANGES.md in that directory.
+Bundled nlohmann headers retain their own MIT notices.
+
+GMR, the XR PC service, Unitree SDKs and optional MCC are fetched separately
+at the revisions in configs/deployment-dependencies.json and retain their
+upstream licenses. Their runtime libraries are not part of this source release.

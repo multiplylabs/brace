@@ -1,7 +1,27 @@
-# macOS
-.DS_Store
-
-# Local tooling
-.claude/
-.playwright-mcp/
-_site/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+.env
+.env.*
+!.env.example
+artifacts/
+data/
+runs/
+/release/
+wandb/
+*.ckpt
+*.onnx
+*.pt
+*.pth
+*.zip
+*.log
+MUJOCO_LOG.TXT
+/external/
+/logs/
+.venv-*/
+build/
+dist/
+*.so
+*.a

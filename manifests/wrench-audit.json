@@ -1,0 +1,618 @@
+{
+  "kind": "source_recipe_and_wrench_audit",
+  "source_snapshot": "source.json",
+  "normalized_values": [
+    "asset root paths"
+  ],
+  "recipe_configs": {
+    "exert": {
+      "training": {
+        "all_groups_match": true,
+        "groups": {
+          "agent": "5a790c939e090741b026595e1b683814c81b71fbb44c60ddc6b7086f1d6957c3",
+          "env": "a6b61a6961288885d2ce172ac384540c445010b6b2138ecf4afdda41fbfc04a5",
+          "motion_lib": "1b0036a612178292219ab3eda1f92989e3b1057302e9f580f70bda72094ce8d2",
+          "robot": "24266a3e82fa3b282886ea83f9cb3dc97d4e48b77e00c442b6e5e8a87d7df90b",
+          "scene_lib": "7ccd987d33ed1b850da70f4d5c36eae278d46b8dd3214b100960429fdef093fa",
+          "simulator": "b408d7b72851961898ad5983b5d190296dee53925c45149ad064d4bb5ffdc18b",
+          "terrain": "f0bb80e9b1d0d2b830d49df1b1816e4371425379220e41eb322b78e22400f758"
+        }
+      },
+      "inference": {
+        "all_groups_match": true,
+        "groups": {
+          "agent": "5a790c939e090741b026595e1b683814c81b71fbb44c60ddc6b7086f1d6957c3",
+          "env": "b1b39c1b056b8cea76047351f7fc257954a38985a248173aacddbd66ed62c055",
+          "motion_lib": "1b0036a612178292219ab3eda1f92989e3b1057302e9f580f70bda72094ce8d2",
+          "robot": "24266a3e82fa3b282886ea83f9cb3dc97d4e48b77e00c442b6e5e8a87d7df90b",
+          "scene_lib": "7ccd987d33ed1b850da70f4d5c36eae278d46b8dd3214b100960429fdef093fa",
+          "simulator": "911bf684412bab8f65904229e5df8942ce7f42c8dab2ed6c375e8bcc5af7de67",
+          "terrain": "5dc948c83042241cdae47652a4bf6e4e0c255a9a42328b8b910c179cf402c32d"
+        }
+      }
+    },
+    "comp": {
+      "training": {
+        "all_groups_match": true,
+        "groups": {
+          "agent": "c9c5f34ef29f412c0c1622f21a2e927a19f2b2ab077f14b63126881e802a10d9",
+          "env": "7412e926efaa1874e69a3be053648e117ffb1bc2a1fe7b61bced87ee70edaff7",
+          "motion_lib": "1b0036a612178292219ab3eda1f92989e3b1057302e9f580f70bda72094ce8d2",
+          "robot": "24266a3e82fa3b282886ea83f9cb3dc97d4e48b77e00c442b6e5e8a87d7df90b",
+          "scene_lib": "7ccd987d33ed1b850da70f4d5c36eae278d46b8dd3214b100960429fdef093fa",
+          "simulator": "d065b2ccad011287f1f4836fa0bcf3c561ab14ceb84ff4868c8e0074e712030c",
+          "terrain": "f0bb80e9b1d0d2b830d49df1b1816e4371425379220e41eb322b78e22400f758"
+        }
+      },
+      "inference": {
+        "all_groups_match": true,
+        "groups": {
+          "agent": "c9c5f34ef29f412c0c1622f21a2e927a19f2b2ab077f14b63126881e802a10d9",
+          "env": "ff954c5ca0c5ceaddad8357909bc7f9c7a3d1a7c3a00ce4f1ad076255cd42a2d",
+          "motion_lib": "1b0036a612178292219ab3eda1f92989e3b1057302e9f580f70bda72094ce8d2",
+          "robot": "24266a3e82fa3b282886ea83f9cb3dc97d4e48b77e00c442b6e5e8a87d7df90b",
+          "scene_lib": "7ccd987d33ed1b850da70f4d5c36eae278d46b8dd3214b100960429fdef093fa",
+          "simulator": "911bf684412bab8f65904229e5df8942ce7f42c8dab2ed6c375e8bcc5af7de67",
+          "terrain": "5dc948c83042241cdae47652a4bf6e4e0c255a9a42328b8b910c179cf402c32d"
+        }
+      }
+    },
+    "student": {
+      "training": {
+        "all_groups_match": true,
+        "groups": {
+          "agent": "b4461217e411ae9b2e3338cd657edff3b48aae7491470fb18f833ef66fda653d",
+          "env": "9f02ba87e9adccfe1e5d8f06394ce77b1ae42e9b565ec97a2f9d81d2982cf355",
+          "motion_lib": "1b0036a612178292219ab3eda1f92989e3b1057302e9f580f70bda72094ce8d2",
+          "robot": "24266a3e82fa3b282886ea83f9cb3dc97d4e48b77e00c442b6e5e8a87d7df90b",
+          "scene_lib": "7ccd987d33ed1b850da70f4d5c36eae278d46b8dd3214b100960429fdef093fa",
+          "simulator": "b408d7b72851961898ad5983b5d190296dee53925c45149ad064d4bb5ffdc18b",
+          "terrain": "f0bb80e9b1d0d2b830d49df1b1816e4371425379220e41eb322b78e22400f758"
+        }
+      },
+      "inference": {
+        "all_groups_match": true,
+        "groups": {
+          "agent": "b4461217e411ae9b2e3338cd657edff3b48aae7491470fb18f833ef66fda653d",
+          "env": "397e01ec87bc8a18086728a69fb349e161dc2e2da1ac7977bfd85da23706d993",
+          "motion_lib": "1b0036a612178292219ab3eda1f92989e3b1057302e9f580f70bda72094ce8d2",
+          "robot": "24266a3e82fa3b282886ea83f9cb3dc97d4e48b77e00c442b6e5e8a87d7df90b",
+          "scene_lib": "7ccd987d33ed1b850da70f4d5c36eae278d46b8dd3214b100960429fdef093fa",
+          "simulator": "911bf684412bab8f65904229e5df8942ce7f42c8dab2ed6c375e8bcc5af7de67",
+          "terrain": "5dc948c83042241cdae47652a4bf6e4e0c255a9a42328b8b910c179cf402c32d"
+        }
+      }
+    }
+  },
+  "matching_config_groups": 42,
+  "weights_changed": false,
+  "training_hyperparameters_changed": false,
+  "fixes": [
+    "Constant inference commands are rebuilt before mode gating; both force and torque recover after a zero gate.",
+    "Deployment publishes feasible exertion commands and converts full torso moments into the actual torso heading frame.",
+    "Compensation deployment publishes zero exertion commands.",
+    "Deployment state/action history timestamps match native ProtoMotions; processed action history resets to zero."
+  ],
+  "full_retraining_completed": false,
+  "hardware_execution_validated": false,
+  "checks": {
+    "tests_passed": 45,
+    "pipeline_cases_passed": 19,
+    "pipeline": [
+      {
+        "operation": "doctor",
+        "passed": true
+      },
+      {
+        "operation": "sim2sim",
+        "passed": true,
+        "case": "mujoco-zero",
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 10.007644491195679,
+          "hand_force/force_cmd_norm": 0.0,
+          "hand_force/force_meas_norm": 0.0,
+          "hand_force/torque_cmd_norm": 0.0,
+          "hand_force/torque_meas_norm": 0.0,
+          "hand_disturbance/force_ext_w_norm": 0.0,
+          "hand_disturbance/torque_ext_w_norm": 0.0,
+          "task_mode/force_cmd_eff_norm": 0.0,
+          "task_mode/torque_cmd_eff_norm": 0.0,
+          "task_mode/wrench_priv_norm": 0.0,
+          "task_mode/torque_priv_norm": 0.0
+        }
+      },
+      {
+        "operation": "sim2sim",
+        "passed": true,
+        "mode": "exert",
+        "case": "mujoco-exert",
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 9.510140628814698,
+          "hand_force/force_cmd_norm": 3.0,
+          "hand_force/force_meas_norm": 4.221998007297516,
+          "hand_force/torque_cmd_norm": 0.0,
+          "hand_force/torque_meas_norm": 0.0,
+          "hand_disturbance/force_ext_w_norm": 0.0,
+          "hand_disturbance/torque_ext_w_norm": 0.0,
+          "task_mode/force_cmd_eff_norm": 3.0,
+          "task_mode/torque_cmd_eff_norm": 0.0,
+          "task_mode/wrench_priv_norm": 4.221998007297516,
+          "task_mode/torque_priv_norm": 0.0
+        }
+      },
+      {
+        "operation": "sim2sim",
+        "passed": true,
+        "mode": "comp",
+        "case": "mujoco-comp",
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 9.717967343330383,
+          "hand_force/force_cmd_norm": 0.0,
+          "hand_force/force_meas_norm": 0.0,
+          "hand_force/torque_cmd_norm": 0.0,
+          "hand_force/torque_meas_norm": 0.0,
+          "hand_disturbance/force_ext_w_norm": 6.0,
+          "hand_disturbance/torque_ext_w_norm": 0.0,
+          "task_mode/force_cmd_eff_norm": 0.0,
+          "task_mode/torque_cmd_eff_norm": 0.0,
+          "task_mode/wrench_priv_norm": 6.000000076293945,
+          "task_mode/torque_priv_norm": 0.0
+        }
+      },
+      {
+        "operation": "export",
+        "passed": true,
+        "case": "export"
+      },
+      {
+        "operation": "sim2sim",
+        "passed": true,
+        "case": "mujoco-onnx",
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 10.012436137199401,
+          "hand_force/force_cmd_norm": 0.0,
+          "hand_force/force_meas_norm": 0.0,
+          "hand_force/torque_cmd_norm": 0.0,
+          "hand_force/torque_meas_norm": 0.0,
+          "hand_disturbance/force_ext_w_norm": 0.0,
+          "hand_disturbance/torque_ext_w_norm": 0.0,
+          "task_mode/force_cmd_eff_norm": 0.0,
+          "task_mode/torque_cmd_eff_norm": 0.0,
+          "task_mode/wrench_priv_norm": 0.0,
+          "task_mode/torque_priv_norm": 0.0
+        },
+        "policy_runtime": "onnxruntime",
+        "live_action_max_abs_difference": 9.213387966156006e-05
+      },
+      {
+        "operation": "evaluate",
+        "passed": true,
+        "mode": "exert",
+        "case": "perclip"
+      },
+      {
+        "operation": "sim2sim",
+        "passed": true,
+        "stage": "exert",
+        "mode": "exert",
+        "case": "wrench-exert-exert-torque",
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 9.295110421180725,
+          "hand_force/force_cmd_norm": 0.0,
+          "hand_force/force_meas_norm": 0.0,
+          "hand_force/torque_cmd_norm": 0.24494898319244385,
+          "hand_force/torque_meas_norm": 0.4253636148199439
+        }
+      },
+      {
+        "operation": "sim2sim",
+        "passed": true,
+        "stage": "exert",
+        "mode": "exert",
+        "case": "wrench-exert-exert-combined",
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 8.951653995513915,
+          "hand_force/force_cmd_norm": 3.2015621662139893,
+          "hand_force/force_meas_norm": 2.8731434062123298,
+          "hand_force/torque_cmd_norm": 0.24494898319244385,
+          "hand_force/torque_meas_norm": 0.29441447876393795
+        }
+      },
+      {
+        "operation": "sim2sim",
+        "passed": true,
+        "stage": "comp",
+        "mode": "comp",
+        "case": "wrench-comp-comp-torque",
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 6.2315746736526485,
+          "hand_disturbance/force_ext_w_norm": 0.0,
+          "hand_disturbance/torque_ext_w_norm": 0.24494898319244385
+        }
+      },
+      {
+        "operation": "sim2sim",
+        "passed": true,
+        "stage": "comp",
+        "mode": "comp",
+        "case": "wrench-comp-comp-combined",
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 6.015340607166291,
+          "hand_disturbance/force_ext_w_norm": 3.2015621662139893,
+          "hand_disturbance/torque_ext_w_norm": 0.27373657941818236
+        }
+      },
+      {
+        "operation": "sim2sim",
+        "passed": true,
+        "stage": "student",
+        "mode": "exert",
+        "case": "wrench-student-exert-torque",
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 9.92904257774353,
+          "hand_force/force_cmd_norm": 0.0,
+          "hand_force/force_meas_norm": 0.0,
+          "hand_force/torque_cmd_norm": 0.24494898319244385,
+          "hand_force/torque_meas_norm": 0.6741238719969987,
+          "hand_disturbance/force_ext_w_norm": 0.0,
+          "hand_disturbance/torque_ext_w_norm": 0.0,
+          "task_mode/force_cmd_eff_norm": 0.0,
+          "task_mode/torque_cmd_eff_norm": 0.24494898244738578,
+          "task_mode/wrench_priv_norm": 0.0,
+          "task_mode/torque_priv_norm": 0.6741238874942064
+        },
+        "policy_runtime": "onnxruntime",
+        "live_action_max_abs_difference": 9.213387966156006e-05
+      },
+      {
+        "operation": "sim2sim",
+        "passed": true,
+        "stage": "student",
+        "mode": "exert",
+        "case": "wrench-student-exert-combined",
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 9.000407853126525,
+          "hand_force/force_cmd_norm": 3.2015621662139893,
+          "hand_force/force_meas_norm": 4.412461042404175,
+          "hand_force/torque_cmd_norm": 0.24494898319244385,
+          "hand_force/torque_meas_norm": 0.45519737515598535,
+          "hand_disturbance/force_ext_w_norm": 0.0,
+          "hand_disturbance/torque_ext_w_norm": 0.0,
+          "task_mode/force_cmd_eff_norm": 3.064723093509674,
+          "task_mode/torque_cmd_eff_norm": 0.234479538500309,
+          "task_mode/wrench_priv_norm": 4.412461042404175,
+          "task_mode/torque_priv_norm": 0.4551973893865943
+        },
+        "policy_runtime": "onnxruntime",
+        "live_action_max_abs_difference": 9.213387966156006e-05
+      },
+      {
+        "operation": "sim2sim",
+        "passed": true,
+        "stage": "student",
+        "mode": "comp",
+        "case": "wrench-student-comp-torque",
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 10.091670293807983,
+          "hand_force/force_cmd_norm": 0.0,
+          "hand_force/force_meas_norm": 0.0,
+          "hand_force/torque_cmd_norm": 0.0,
+          "hand_force/torque_meas_norm": 0.0,
+          "hand_disturbance/force_ext_w_norm": 0.0,
+          "hand_disturbance/torque_ext_w_norm": 0.24494898319244385,
+          "task_mode/force_cmd_eff_norm": 0.0,
+          "task_mode/torque_cmd_eff_norm": 0.0,
+          "task_mode/wrench_priv_norm": 0.0,
+          "task_mode/torque_priv_norm": 0.24494898095726966
+        },
+        "policy_runtime": "onnxruntime",
+        "live_action_max_abs_difference": 0.00013950467109680176
+      },
+      {
+        "operation": "sim2sim",
+        "passed": true,
+        "stage": "student",
+        "mode": "comp",
+        "case": "wrench-student-comp-combined",
+        "kind": "functional_smoke",
+        "steps": 100,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 10.002549905776977,
+          "hand_force/force_cmd_norm": 0.0,
+          "hand_force/force_meas_norm": 0.0,
+          "hand_force/torque_cmd_norm": 0.0,
+          "hand_force/torque_meas_norm": 0.0,
+          "hand_disturbance/force_ext_w_norm": 3.2015621662139893,
+          "hand_disturbance/torque_ext_w_norm": 0.3172560104727745,
+          "task_mode/force_cmd_eff_norm": 0.0,
+          "task_mode/torque_cmd_eff_norm": 0.0,
+          "task_mode/wrench_priv_norm": 3.201562144756317,
+          "task_mode/torque_priv_norm": 0.3172560170292854
+        },
+        "policy_runtime": "onnxruntime",
+        "live_action_max_abs_difference": 0.0001512467861175537
+      },
+      {
+        "operation": "infer",
+        "passed": true,
+        "case": "isaac",
+        "kind": "functional_smoke",
+        "steps": 50,
+        "num_envs": 1,
+        "seed": 0,
+        "finite_actions_and_rewards": true,
+        "termination_count": 0,
+        "reset_count": 0,
+        "mean_metrics": {
+          "reward": 8.94178246498108,
+          "hand_force/force_cmd_norm": 0.0,
+          "hand_force/force_meas_norm": 0.0,
+          "hand_force/torque_cmd_norm": 0.0,
+          "hand_force/torque_meas_norm": 0.0,
+          "hand_disturbance/force_ext_w_norm": 0.0,
+          "hand_disturbance/torque_ext_w_norm": 0.0,
+          "task_mode/force_cmd_eff_norm": 0.0,
+          "task_mode/torque_cmd_eff_norm": 0.0,
+          "task_mode/wrench_priv_norm": 0.0,
+          "task_mode/torque_priv_norm": 0.0
+        }
+      },
+      {
+        "operation": "train",
+        "passed": true,
+        "stage": "exert"
+      },
+      {
+        "operation": "train",
+        "passed": true,
+        "stage": "comp"
+      },
+      {
+        "operation": "train",
+        "passed": true,
+        "stage": "student"
+      }
+    ],
+    "training_smokes": {
+      "exert": {
+        "epoch": 1,
+        "step_count": 64,
+        "finite_model_tensors": true,
+        "student_uses_new_teachers": false
+      },
+      "comp": {
+        "epoch": 1,
+        "step_count": 64,
+        "finite_model_tensors": true,
+        "student_uses_new_teachers": false
+      },
+      "student": {
+        "epoch": 1,
+        "step_count": 64,
+        "finite_model_tensors": true,
+        "student_uses_new_teachers": true
+      }
+    },
+    "deployment": {
+      "hardware_opened": false,
+      "cases": [
+        {
+          "mode": "exert",
+          "force_xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "torque_xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "clip",
+          "steps": 100,
+          "finite_targets_and_state": true,
+          "streamed": false,
+          "force_gate_seen": true,
+          "brace_goal_seen": false,
+          "mean_step_ms": 2.660766167100519,
+          "student_torque_command_max_norm": 0.0,
+          "root_height_end_m": 0.7673424744313212
+        },
+        {
+          "mode": "exert",
+          "force_xyz": [
+            3.0,
+            0.0,
+            0.0
+          ],
+          "torque_xyz": [
+            0.1,
+            0.2,
+            -0.1
+          ],
+          "reference": "clip",
+          "steps": 100,
+          "finite_targets_and_state": true,
+          "streamed": false,
+          "force_gate_seen": true,
+          "brace_goal_seen": true,
+          "mean_step_ms": 26.51953167747706,
+          "student_torque_command_max_norm": 0.34641018509864807,
+          "root_height_end_m": 0.7677491632981239
+        },
+        {
+          "mode": "exert",
+          "force_xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "torque_xyz": [
+            0.1,
+            0.2,
+            -0.1
+          ],
+          "reference": "clip",
+          "steps": 100,
+          "finite_targets_and_state": true,
+          "streamed": false,
+          "force_gate_seen": true,
+          "brace_goal_seen": true,
+          "mean_step_ms": 25.673038905952126,
+          "student_torque_command_max_norm": 0.34641018509864807,
+          "root_height_end_m": 0.7683889102567879
+        },
+        {
+          "mode": "comp",
+          "force_xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "torque_xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "clip",
+          "steps": 100,
+          "finite_targets_and_state": true,
+          "streamed": false,
+          "force_gate_seen": true,
+          "brace_goal_seen": false,
+          "mean_step_ms": 2.526217494159937,
+          "student_torque_command_max_norm": 0.0,
+          "root_height_end_m": 0.7394023214108024
+        },
+        {
+          "mode": "comp",
+          "force_xyz": [
+            3.0,
+            0.0,
+            0.0
+          ],
+          "torque_xyz": [
+            0.1,
+            0.2,
+            -0.1
+          ],
+          "reference": "clip",
+          "steps": 100,
+          "finite_targets_and_state": true,
+          "streamed": false,
+          "force_gate_seen": true,
+          "brace_goal_seen": false,
+          "mean_step_ms": 2.525150722358376,
+          "student_torque_command_max_norm": 0.0,
+          "root_height_end_m": 0.7384751044423682
+        },
+        {
+          "mode": "exert",
+          "force_xyz": [
+            3.0,
+            0.0,
+            0.0
+          ],
+          "torque_xyz": [
+            0.1,
+            0.2,
+            -0.1
+          ],
+          "reference": "loopback_vr",
+          "steps": 150,
+          "finite_targets_and_state": true,
+          "streamed": true,
+          "force_gate_seen": true,
+          "brace_goal_seen": true,
+          "mean_step_ms": 21.22987932059914,
+          "student_torque_command_max_norm": 0.34641018509864807,
+          "root_height_end_m": 0.7607092339642622
+        }
+      ]
+    },
+    "original_source_files_unchanged": 373,
+    "mode_gate_regression_fails_against_original_kernel": true
+  }
+}
